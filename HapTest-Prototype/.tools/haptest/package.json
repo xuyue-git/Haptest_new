@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "haptest": "^0.2.3"
+  }
+}

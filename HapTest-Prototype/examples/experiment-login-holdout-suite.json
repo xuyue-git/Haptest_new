@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "name": "caloriebuddies-login-diagnostic-page-heldout-exploratory",
+  "limitations": "这两例来自同一真实项目的登录诊断页，但 CSS 故障由研究者注入；它们独立于饮食页模板，却不是独立应用或真实平台故障。样本小，结果不证明普遍优越性。",
+  "template": "login-holdout",
+  "provenance": "CalorieBuddies/src/main/resources/static/test-login.html, SHA-256 ac23a615a4d2c544014d96fc4ffdfa4863cbba5f8057066219e135e2f4d8cb6b; copied with only a local layout.css link",
+  "files": ["index.html", "layout.css"],
+  "editable_files": ["layout.css"],
+  "strip_comments": true,
+  "entry": "index.html",
+  "viewports": [[390, 844], [820, 900]],
+  "task_expectations": "Keep the login diagnostic page's heading, email and password fields, login button, and status-check behavior. At 390x844 and 820x900, these controls must remain visible, fully inside the viewport, and readable. Preserve the page's original inline CSS and JavaScript; edit only layout.css. Do not add external resources.",
+  "checks": [
+    {"action": "assert_in_viewport", "selector": "#email"},
+    {"action": "assert_in_viewport", "selector": "#password"},
+    {"action": "assert_in_viewport", "selector": "#loginBtn"},
+    {"action": "assert_visible", "selector": "#loginBtn"},
+    {"action": "click", "selector": ".btn-group button:first-child"},
+    {"action": "assert_text", "selector": "#status", "value": "❌ 当前未登录"}
+  ],
+  "cases": [
+    {
+      "id": "login-overflow",
+      "expected_kinds": ["horizontal-overflow"],
+      "setup_edits": [
+        {"path": "layout.css", "old": "/* OVERFLOW_FAULT */", "new": "@media (max-width: 480px) { .container { min-width: 600px; } }"}
+      ]
+    },
+    {
+      "id": "login-clipping",
+      "expected_kinds": ["text-clipping"],
+      "setup_edits": [
+        {"path": "layout.css", "old": "/* CLIPPING_FAULT */", "new": "@media (max-width: 480px) { h1 { width: 120px; white-space: nowrap; overflow: hidden; } }"}
+      ]
+    }
+  ],
+  "evidence_format": "compact-cssom-v2",
+  "modes": ["source-only", "source-and-evidence", "source-and-diagnosis"]
+}

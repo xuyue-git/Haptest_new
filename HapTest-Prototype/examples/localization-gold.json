@@ -1,0 +1,8 @@
+{
+  "origin": "Known CSS fault injections in examples/meal-demo/style.css; labels are fixture design, not discovered bugs",
+  "faults": {
+    "horizontal-overflow": {"selector": ".dashboard", "declarations": {"width": "600px"}},
+    "text-clipping": {"selector": ".meal-name", "declarations": {"width": "150px"}},
+    "occlusion": {"selector": ".promo", "declarations": {"bottom": "70px", "z-index": "10"}}
+  }
+}

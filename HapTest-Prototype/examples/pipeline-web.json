@@ -1,0 +1,16 @@
+{
+  "source": "meal-demo",
+  "files": ["index.html", "style.css"],
+  "scenario": "meal-save",
+  "state_token": "fresh-browser-meal-fixture-v1",
+  "targets": [
+    {"id":"narrow", "platform":"web", "entry":"index.html", "width":390, "height":844,
+     "checks":[{"action":"assert_visible","selector":"#save"},{"action":"click","selector":"#save"},{"action":"assert_text","selector":"#status","value":"已保存 1 条饮食记录"}]},
+    {"id":"wide", "platform":"web", "entry":"index.html", "width":820, "height":900,
+     "checks":[{"action":"assert_visible","selector":"#save"},{"action":"click","selector":"#save"},{"action":"assert_text","selector":"#status","value":"已保存 1 条饮食记录"}]}
+  ],
+  "mapping": [
+    {"id":"save-meal","left":{"key":"save"},"right":{"key":"save"}},
+    {"id":"save-result","left":{"key":"status"},"right":{"key":"status"}}
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "platform": "harmony",
+  "target": "127.0.0.1:5555",
+  "tool": "C:/Program Files/Huawei/DevEco Studio/sdk/default/openharmony/toolchains/hdc.exe",
+  "viewer_url": "http://127.0.0.1:7793",
+  "bundle": "com.caloriebuddies.harmony",
+  "settle_seconds": 2,
+  "system_screenshot": true,
+  "actions": [
+    {"action": "tap", "selector": {"text": "SIGN UP", "type": "button"}}
+  ],
+  "pre_webview_checks": [
+    {"action": "assert_visible", "selector": {"text": "Create Your Account", "type": "heading"}}
+  ],
+  "checks": [
+    {"action": "assert_visible", "selector": {"text": "LOG IN", "type": "button"}}
+  ],
+  "webview": {
+    "socket": "auto",
+    "page_url": "http://127.0.0.1:8080/",
+    "actions": [
+      {"action": "click", "selector": "#screen-signup p span"}
+    ],
+    "checks": [
+      {"action": "assert_visible", "selector": "#screen-landing"},
+      {"action": "assert_visible", "selector": "#screen-landing button.btn-outline"}
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "platform": "harmony",
+  "target": "127.0.0.1:5555",
+  "tool": "C:/Program Files/Huawei/DevEco Studio/sdk/default/openharmony/toolchains/hdc.exe",
+  "viewer_url": "http://127.0.0.1:7793",
+  "bundle": "com.caloriebuddies.harmony",
+  "settle_seconds": 2,
+  "system_screenshot": true,
+  "actions": [
+    {"action": "tap", "selector": {"text": "SIGN UP", "type": "button"}}
+  ],
+  "checks": [
+    {"action": "assert_visible", "selector": {"text": "Create Your Account", "type": "heading"}},
+    {"action": "assert_in_viewport", "selector": {"description": "Full Name", "type": "textField"}},
+    {"action": "assert_in_viewport", "selector": {"description": "Email", "type": "textField"}},
+    {"action": "assert_in_viewport", "selector": {"description": "Password", "type": "textField"}},
+    {"action": "assert_in_viewport", "selector": {"description": "Confirm Password", "type": "textField"}}
+  ],
+  "webview": {
+    "socket": "auto",
+    "page_url": "http://127.0.0.1:8080/",
+    "actions": [],
+    "checks": [
+      {"action": "assert_visible", "selector": "#screen-signup h3"},
+      {"action": "assert_visible", "selector": "#screen-signup input[placeholder='Full Name']"},
+      {"action": "assert_visible", "selector": "#screen-signup input[placeholder='Email']"},
+      {"action": "assert_visible", "selector": "#screen-signup input[placeholder='Password']"},
+      {"action": "assert_visible", "selector": "#screen-signup input[placeholder='Confirm Password']"}
+    ]
+  }
+}

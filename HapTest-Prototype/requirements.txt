@@ -1,0 +1,5 @@
+# Core import / analysis / patching / model HTTP use only Python standard library.
+# Required for browser collection and the demo; version verified on this workstation.
+playwright==1.56.0
+# Native raster registration (optional unless native_validation is enabled).
+Pillow==12.2.0

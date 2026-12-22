@@ -1,0 +1,474 @@
+{
+  "source": "C:/Users/<user>/DevEcoStudioProjects/HapTestCalorieFunctionalApi20/backend-source",
+  "files": [
+    "src/main/resources/static/index.html",
+    "src/main/resources/static/css/harmony.css"
+  ],
+  "editable_files": [
+    "src/main/resources/static/index.html",
+    "src/main/resources/static/css/harmony.css"
+  ],
+  "source_ranges": {
+    "src/main/resources/static/index.html": [
+      [
+        1,
+        132
+      ],
+      [
+        1510,
+        1568
+      ],
+      [
+        7214,
+        7217
+      ]
+    ]
+  },
+  "scenario": "caloriebuddies-signup-two-native-widths",
+  "state_token": "research-backend-source-fresh-launch-v1",
+  "note": "Two native WebView sizes on ONE API21 emulator; not two devices, OS versions or independent defects. Backend is rebuilt; recorded API20 research wrappers are installed by hash.",
+  "targets": [
+    {
+      "id": "mate70pro-wide",
+      "platform": "harmony",
+      "target": "127.0.0.1:5555",
+      "tool": "C:/Program Files/Huawei/DevEco Studio/sdk/default/openharmony/toolchains/hdc.exe",
+      "viewer_url": "http://127.0.0.1:7793",
+      "bundle": "com.caloriebuddies.harmony",
+      "system_screenshot": true,
+      "native_validation": true,
+      "settle_seconds": 2,
+      "build": {
+        "argv": [
+          "pwsh.exe",
+          "-NoProfile",
+          "-File",
+          "C:/Users/<user>/Desktop/大三上学期/科研课堂/HapTest-Prototype/scripts/research-backend.ps1",
+          "-Action",
+          "Build",
+          "-Source",
+          "{source}"
+        ],
+        "artifact": "target/backend-0.0.1-SNAPSHOT.jar",
+        "timeout": 300
+      },
+      "install": {
+        "argv": [
+          "pwsh.exe",
+          "-NoProfile",
+          "-File",
+          "C:/Users/<user>/Desktop/大三上学期/科研课堂/HapTest-Prototype/scripts/research-backend.ps1",
+          "-Action",
+          "Start",
+          "-Source",
+          "{source}",
+          "-Artifact",
+          "{artifact}",
+          "-Runtime",
+          "C:/Users/<user>/AppData/Local/HapTestResearchBackend"
+        ],
+        "timeout": 90
+      },
+      "setup": [
+        {
+          "argv": [
+            "pwsh.exe",
+            "-NoProfile",
+            "-File",
+            "C:\\Users\\<user>\\Desktop\\大三上学期\\科研课堂\\HapTest-Prototype\\scripts\\research-hap.ps1",
+            "-Action",
+            "Install",
+            "-Artifact",
+            "C:\\Users\\<user>\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\LocalCache\\Local\\HapTestResearchHaps\\portrait-20261001\\portrait.hap",
+            "-ExpectedSha256",
+            "f7a6d83c4c7679954d1686065a39e16db68d5e6065999631a230fc996a8c2791"
+          ],
+          "success_contains": "RESEARCH_HAP_INSTALLED"
+        },
+        {
+          "argv": [
+            "pwsh.exe",
+            "-NoProfile",
+            "-File",
+            "C:/Users/<user>/Desktop/大三上学期/科研课堂/HapTest-Prototype/scripts/ensure-research-forward.ps1",
+            "-Hdc",
+            "C:/Program Files/Huawei/DevEco Studio/sdk/default/openharmony/toolchains/hdc.exe",
+            "-Target",
+            "127.0.0.1:5555"
+          ],
+          "success_contains": "RESEARCH_FORWARD_READY"
+        },
+        {
+          "argv": [
+            "C:/Program Files/Huawei/DevEco Studio/sdk/default/openharmony/toolchains/hdc.exe",
+            "-t",
+            "127.0.0.1:5555",
+            "shell",
+            "aa",
+            "force-stop",
+            "com.caloriebuddies.harmony"
+          ],
+          "success_contains": "successfully"
+        },
+        {
+          "argv": [
+            "C:/Program Files/Huawei/DevEco Studio/sdk/default/openharmony/toolchains/hdc.exe",
+            "-t",
+            "127.0.0.1:5555",
+            "shell",
+            "bm",
+            "clean",
+            "-n",
+            "com.caloriebuddies.harmony",
+            "-c"
+          ],
+          "success_contains": "successfully"
+        },
+        {
+          "argv": [
+            "C:/Program Files/Huawei/DevEco Studio/sdk/default/openharmony/toolchains/hdc.exe",
+            "-t",
+            "127.0.0.1:5555",
+            "shell",
+            "aa",
+            "start",
+            "-b",
+            "com.caloriebuddies.harmony",
+            "-a",
+            "EntryAbility"
+          ],
+          "success_contains": "successfully"
+        },
+        {
+          "argv": [
+            "pwsh.exe",
+            "-NoProfile",
+            "-Command",
+            "Start-Sleep -Seconds 5"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "action": "tap",
+          "selector": {
+            "text": "SIGN UP",
+            "type": "button"
+          }
+        }
+      ],
+      "checks": [
+        {
+          "action": "assert_visible",
+          "selector": {
+            "text": "Create Your Account",
+            "type": "heading"
+          }
+        },
+        {
+          "action": "assert_in_viewport",
+          "selector": {
+            "description": "Full Name",
+            "type": "textField"
+          }
+        },
+        {
+          "action": "assert_in_viewport",
+          "selector": {
+            "description": "Email",
+            "type": "textField"
+          }
+        },
+        {
+          "action": "assert_in_viewport",
+          "selector": {
+            "description": "Password",
+            "type": "textField"
+          }
+        },
+        {
+          "action": "assert_in_viewport",
+          "selector": {
+            "description": "Confirm Password",
+            "type": "textField"
+          }
+        }
+      ],
+      "webview": {
+        "socket": "auto",
+        "page_url": "http://127.0.0.1:8080/",
+        "source_document": "src/main/resources/static/index.html",
+        "actions": [],
+        "verify_loaded_styles": true,
+        "checks": [
+          {
+            "action": "assert_visible",
+            "selector": "#screen-signup h3"
+          },
+          {
+            "action": "assert_visible",
+            "selector": "#screen-signup input[placeholder='Full Name']"
+          },
+          {
+            "action": "assert_visible",
+            "selector": "#screen-signup input[placeholder='Email']"
+          },
+          {
+            "action": "assert_visible",
+            "selector": "#screen-signup input[placeholder='Password']"
+          },
+          {
+            "action": "assert_visible",
+            "selector": "#screen-signup input[placeholder='Confirm Password']"
+          }
+        ]
+      },
+      "expected_viewport": {
+        "width": 376,
+        "height": 743
+      },
+      "configuration": {
+        "device": "Mate 70 Pro API21",
+        "web_width_percent": 100,
+        "research_hap_sha256": "f7a6d83c4c7679954d1686065a39e16db68d5e6065999631a230fc996a8c2791"
+      },
+      "pre_build": [
+        {
+          "argv": [
+            "pwsh.exe",
+            "-NoProfile",
+            "-File",
+            "C:\\Users\\<user>\\Desktop\\大三上学期\\科研课堂\\HapTest-Prototype\\scripts\\research-backend.ps1",
+            "-Action",
+            "Stop",
+            "-Runtime",
+            "C:/Users/<user>/AppData/Local/HapTestResearchBackend"
+          ],
+          "success_contains": "Research backend stopped."
+        }
+      ],
+      "initial_ready_timeout_seconds": 15
+    },
+    {
+      "id": "mate70pro-narrow",
+      "platform": "harmony",
+      "target": "127.0.0.1:5555",
+      "tool": "C:/Program Files/Huawei/DevEco Studio/sdk/default/openharmony/toolchains/hdc.exe",
+      "viewer_url": "http://127.0.0.1:7793",
+      "bundle": "com.caloriebuddies.harmony",
+      "system_screenshot": true,
+      "native_validation": true,
+      "settle_seconds": 2,
+      "build": {
+        "argv": [
+          "pwsh.exe",
+          "-NoProfile",
+          "-File",
+          "C:/Users/<user>/Desktop/大三上学期/科研课堂/HapTest-Prototype/scripts/research-backend.ps1",
+          "-Action",
+          "Build",
+          "-Source",
+          "{source}"
+        ],
+        "artifact": "target/backend-0.0.1-SNAPSHOT.jar",
+        "timeout": 300
+      },
+      "install": {
+        "argv": [
+          "pwsh.exe",
+          "-NoProfile",
+          "-File",
+          "C:/Users/<user>/Desktop/大三上学期/科研课堂/HapTest-Prototype/scripts/research-backend.ps1",
+          "-Action",
+          "Start",
+          "-Source",
+          "{source}",
+          "-Artifact",
+          "{artifact}",
+          "-Runtime",
+          "C:/Users/<user>/AppData/Local/HapTestResearchBackend"
+        ],
+        "timeout": 90
+      },
+      "setup": [
+        {
+          "argv": [
+            "pwsh.exe",
+            "-NoProfile",
+            "-File",
+            "C:\\Users\\<user>\\Desktop\\大三上学期\\科研课堂\\HapTest-Prototype\\scripts\\research-hap.ps1",
+            "-Action",
+            "Install",
+            "-Artifact",
+            "C:\\Users\\<user>\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\LocalCache\\Local\\HapTestResearchHaps\\narrow-effective-20261001\\portrait-80.hap",
+            "-ExpectedSha256",
+            "a07db1c39cecdeed273cb87ce262e830767a6c5408363c95508d710231bc4c6e"
+          ],
+          "success_contains": "RESEARCH_HAP_INSTALLED"
+        },
+        {
+          "argv": [
+            "pwsh.exe",
+            "-NoProfile",
+            "-File",
+            "C:/Users/<user>/Desktop/大三上学期/科研课堂/HapTest-Prototype/scripts/ensure-research-forward.ps1",
+            "-Hdc",
+            "C:/Program Files/Huawei/DevEco Studio/sdk/default/openharmony/toolchains/hdc.exe",
+            "-Target",
+            "127.0.0.1:5555"
+          ],
+          "success_contains": "RESEARCH_FORWARD_READY"
+        },
+        {
+          "argv": [
+            "C:/Program Files/Huawei/DevEco Studio/sdk/default/openharmony/toolchains/hdc.exe",
+            "-t",
+            "127.0.0.1:5555",
+            "shell",
+            "aa",
+            "force-stop",
+            "com.caloriebuddies.harmony"
+          ],
+          "success_contains": "successfully"
+        },
+        {
+          "argv": [
+            "C:/Program Files/Huawei/DevEco Studio/sdk/default/openharmony/toolchains/hdc.exe",
+            "-t",
+            "127.0.0.1:5555",
+            "shell",
+            "bm",
+            "clean",
+            "-n",
+            "com.caloriebuddies.harmony",
+            "-c"
+          ],
+          "success_contains": "successfully"
+        },
+        {
+          "argv": [
+            "C:/Program Files/Huawei/DevEco Studio/sdk/default/openharmony/toolchains/hdc.exe",
+            "-t",
+            "127.0.0.1:5555",
+            "shell",
+            "aa",
+            "start",
+            "-b",
+            "com.caloriebuddies.harmony",
+            "-a",
+            "EntryAbility"
+          ],
+          "success_contains": "successfully"
+        },
+        {
+          "argv": [
+            "pwsh.exe",
+            "-NoProfile",
+            "-Command",
+            "Start-Sleep -Seconds 5"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "action": "tap",
+          "selector": {
+            "text": "SIGN UP",
+            "type": "button"
+          }
+        }
+      ],
+      "checks": [
+        {
+          "action": "assert_visible",
+          "selector": {
+            "text": "Create Your Account",
+            "type": "heading"
+          }
+        },
+        {
+          "action": "assert_in_viewport",
+          "selector": {
+            "description": "Full Name",
+            "type": "textField"
+          }
+        },
+        {
+          "action": "assert_in_viewport",
+          "selector": {
+            "description": "Email",
+            "type": "textField"
+          }
+        },
+        {
+          "action": "assert_in_viewport",
+          "selector": {
+            "description": "Password",
+            "type": "textField"
+          }
+        },
+        {
+          "action": "assert_in_viewport",
+          "selector": {
+            "description": "Confirm Password",
+            "type": "textField"
+          }
+        }
+      ],
+      "webview": {
+        "socket": "auto",
+        "page_url": "http://127.0.0.1:8080/",
+        "source_document": "src/main/resources/static/index.html",
+        "actions": [],
+        "verify_loaded_styles": true,
+        "checks": [
+          {
+            "action": "assert_visible",
+            "selector": "#screen-signup h3"
+          },
+          {
+            "action": "assert_visible",
+            "selector": "#screen-signup input[placeholder='Full Name']"
+          },
+          {
+            "action": "assert_visible",
+            "selector": "#screen-signup input[placeholder='Email']"
+          },
+          {
+            "action": "assert_visible",
+            "selector": "#screen-signup input[placeholder='Password']"
+          },
+          {
+            "action": "assert_visible",
+            "selector": "#screen-signup input[placeholder='Confirm Password']"
+          }
+        ]
+      },
+      "expected_viewport": {
+        "width": 301,
+        "height": 743
+      },
+      "configuration": {
+        "device": "Mate 70 Pro API21",
+        "web_width_percent": 80,
+        "research_hap_sha256": "a07db1c39cecdeed273cb87ce262e830767a6c5408363c95508d710231bc4c6e"
+      },
+      "pre_build": [
+        {
+          "argv": [
+            "pwsh.exe",
+            "-NoProfile",
+            "-File",
+            "C:\\Users\\<user>\\Desktop\\大三上学期\\科研课堂\\HapTest-Prototype\\scripts\\research-backend.ps1",
+            "-Action",
+            "Stop",
+            "-Runtime",
+            "C:/Users/<user>/AppData/Local/HapTestResearchBackend"
+          ],
+          "success_contains": "Research backend stopped."
+        }
+      ],
+      "initial_ready_timeout_seconds": 15
+    }
+  ]
+}

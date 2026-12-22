@@ -1,0 +1,8 @@
+{
+  "actions": [],
+  "checks": [
+    {"action": "assert_visible", "selector": "#save"},
+    {"action": "click", "selector": "#save"},
+    {"action": "assert_text", "selector": "#status", "value": "已保存 1 条饮食记录"}
+  ]
+}

@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>登录测试页面</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #064e3b;
+            margin-bottom: 20px;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #374151;
+        }
+        input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #d1d5db;
+            border-radius: 5px;
+            font-size: 14px;
+            box-sizing: border-box;
+        }
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #22c55e;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        button:hover {
+            background: #16a34a;
+        }
+        button:disabled {
+            background: #9ca3af;
+            cursor: not-allowed;
+        }
+        .status {
+            margin-top: 20px;
+            padding: 15px;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+        .status.success {
+            background: #d1fae5;
+            color: #065f46;
+            border: 1px solid #10b981;
+        }
+        .status.error {
+            background: #fee2e2;
+            color: #991b1b;
+            border: 1px solid #ef4444;
+        }
+        .status.info {
+            background: #dbeafe;
+            color: #1e40af;
+            border: 1px solid #3b82f6;
+        }
+        .debug {
+            margin-top: 20px;
+            padding: 15px;
+            background: #f3f4f6;
+            border-radius: 5px;
+            font-family: 'Courier New', monospace;
+            font-size: 12px;
+            max-height: 300px;
+            overflow-y: auto;
+        }
+        .debug h3 {
+            margin-top: 0;
+            color: #374151;
+        }
+        .debug pre {
+            margin: 5px 0;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+        }
+        .btn-group {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-top: 20px;
+        }
+        .btn-secondary {
+            background: #6b7280;
+        }
+        .btn-secondary:hover {
+            background: #4b5563;
+        }
+    </style>
+    <link rel="stylesheet" href="layout.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🔐 登录功能测试</h1>
+        
+        <div class="form-group">
+            <label for="email">邮箱:</label>
+            <input type="email" id="email" value="newuser@example.com" placeholder="请输入邮箱">
+        </div>
+        
+        <div class="form-group">
+            <label for="password">密码:</label>
+            <input type="password" id="password" value="pass123" placeholder="请输入密码">
+        </div>
+        
+        <button id="loginBtn" onclick="testLogin()">登录测试</button>
+        
+        <div class="btn-group">
+            <button class="btn-secondary" onclick="checkStatus()">检查登录状态</button>
+            <button class="btn-secondary" onclick="testLogout()">清除登录信息</button>
+        </div>
+        
+        <div id="status" style="display:none"></div>
+        
+        <div class="debug">
+            <h3>调试信息:</h3>
+            <div id="debugInfo">点击"检查登录状态"查看详细信息</div>
+        </div>
+    </div>
+
+    <script>
+        function showStatus(message, type) {
+            const statusDiv = document.getElementById('status');
+            statusDiv.className = 'status ' + type;
+            statusDiv.textContent = message;
+            statusDiv.style.display = 'block';
+        }
+
+        function updateDebugInfo(info) {
+            document.getElementById('debugInfo').innerHTML = '<pre>' + info + '</pre>';
+        }
+
+        function testLogin() {
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+            const btn = document.getElementById('loginBtn');
+            
+            if (!email || !password) {
+                showStatus('请填写邮箱和密码', 'error');
+                return;
+            }
+            
+            btn.disabled = true;
+            btn.textContent = '登录中...';
+            showStatus('正在登录...', 'info');
+            
+            fetch('/api/auth/login', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ email: email, password: password })
+            })
+            .then(res => res.json())
+            .then(data => {
+                console.log('登录响应:', data);
+                
+                if (data.success) {
+                    // 保存用户信息
+                    window.__cb_dbUserId = Number(data.userId || 0);
+                    localStorage.setItem('userId', String(data.userId));
+                    localStorage.setItem('userEmail', data.email || '');
+                    localStorage.setItem('userFullName', data.fullName || '');
+                    localStorage.setItem('cb_db_uid', String(data.userId)); // 兼容旧键名
+                    
+                    showStatus('✅ 登录成功！用户ID: ' + data.userId + ', 姓名: ' + data.fullName, 'success');
+                    
+                    setTimeout(checkStatus, 500);
+                } else {
+                    showStatus('❌ 登录失败: ' + (data.message || '未知错误'), 'error');
+                }
+            })
+            .catch(err => {
+                console.error('登录错误:', err);
+                showStatus('❌ 网络错误: ' + err.message, 'error');
+            })
+            .finally(() => {
+                btn.disabled = false;
+                btn.textContent = '登录测试';
+            });
+        }
+
+        function checkStatus() {
+            const info = [];
+            
+            info.push('=== 全局变量 ===');
+            info.push('window.__cb_dbUserId: ' + (window.__cb_dbUserId || '未设置'));
+            
+            info.push('\n=== localStorage 存储 ===');
+            info.push('userId: ' + (localStorage.getItem('userId') || '未设置'));
+            info.push('userEmail: ' + (localStorage.getItem('userEmail') || '未设置'));
+            info.push('userFullName: ' + (localStorage.getItem('userFullName') || '未设置'));
+            info.push('cb_db_uid (旧): ' + (localStorage.getItem('cb_db_uid') || '未设置'));
+            
+            info.push('\n=== 登录状态判断 ===');
+            const userId = Number(window.__cb_dbUserId || localStorage.getItem('userId') || 0);
+            if (userId > 0) {
+                info.push('✅ 已登录，用户ID: ' + userId);
+                showStatus('✅ 当前已登录，用户ID: ' + userId, 'success');
+            } else {
+                info.push('❌ 未登录');
+                showStatus('❌ 当前未登录', 'error');
+            }
+            
+            updateDebugInfo(info.join('\n'));
+        }
+
+        function testLogout() {
+            window.__cb_dbUserId = 0;
+            localStorage.removeItem('userId');
+            localStorage.removeItem('userEmail');
+            localStorage.removeItem('userFullName');
+            localStorage.removeItem('cb_db_uid');
+            
+            showStatus('✅ 已清除所有登录信息', 'success');
+            checkStatus();
+        }
+
+        // 页面加载时检查状态
+        window.addEventListener('DOMContentLoaded', function() {
+            checkStatus();
+            
+            // 回车登录
+            document.getElementById('password').addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') {
+                    testLogin();
+                }
+            });
+        });
+    </script>
+</body>
+</html>

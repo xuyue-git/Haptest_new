@@ -1,0 +1,4 @@
+# Stage-four recorded browser runtime; legacy requirements.txt remains unchanged.
+playwright==1.60.0
+# Optional for native raster validation and related tests.
+Pillow==12.2.0

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>HapTest · 自动迭代修复</title><link rel="stylesheet" href="/app.css"><link rel="stylesheet" href="/repair-loop.css"><script src="/repair-loop.js" defer></script></head>
+<body>
+<header class="masthead"><a class="brand" href="/" aria-label="回到工作台">HapTest<span>LOCAL LAB / 本地实验室</span></a><div id="connection" role="status">正在连接本地服务…</div></header>
+<main>
+<section class="intro loop-intro"><div><h1>自动迭代修复</h1><p>批准一次，之后自动完成：模型修改代码、重新编译、三台模拟器重测，还有问题就把结果发回去再改。<br>目前只支持 Joplin 笔记应用里“部分设备看不到按钮”这一类布局问题。</p></div></section>
+<div id="error-banner" class="error-banner" role="alert" hidden></div>
+
+<section class="panel loop-step" aria-labelledby="step-1"><h2 id="step-1">找出问题</h2>
+<p id="detect-text">在手机、平板、电脑模拟器上逐台检查未修改的应用，不发送模型请求。</p>
+<div class="model-actions"><button id="detect" class="secondary" type="button">重新检测</button><label class="run-pick">记录 <select id="run-select"></select></label></div>
+<div id="found" hidden><h3>发现的问题</h3><ul id="found-list"></ul></div></section>
+
+<section class="panel loop-step" id="approve-panel" aria-labelledby="step-2" hidden><h2 id="step-2">批准</h2>
+<p id="limits"></p>
+<h3>怎样才算修好</h3><ul id="acceptance"></ul><p class="muted">有一条没达到就不算修好。次数用完仍没达到，会如实记为失败。</p>
+<details><summary>查看将要发送的第一次请求全文</summary><pre id="first-request"></pre></details>
+<p class="muted">第二次和第三次的内容由程序按实测结果自动写出，只包含同一个文件的同一段代码、上次的修改和仍然存在的问题，上限不变。</p>
+<form id="approve-form" autocomplete="off">
+<div class="model-fields"><label>DeepSeek 中转 API Key<input id="api-key" type="password" autocomplete="off" spellcheck="false" placeholder="只保存在内存里，关闭工作台即清除"></label>
+<label>最多发送几次付费请求<select id="requests"><option>1</option><option>2</option><option selected>3</option></select></label></div>
+<div class="model-actions"><button id="approve" class="primary" type="submit">批准并开始</button><span id="key-state" class="muted"></span></div><p id="approve-error" class="error" role="alert" hidden></p></form></section>
+
+<section class="panel loop-step" id="progress-panel" aria-labelledby="step-3" hidden><div class="model-heading"><h2 id="step-3">自动修复</h2><span id="badge" class="badge" role="status"></span></div>
+<p id="now" aria-live="polite"></p>
+<p id="rehearsal-note" class="notice" hidden>离线演练：没有联网，也没有请求模型，用的是事先存好的回复，只用来检查流程，不算模型修复成绩。</p>
+<p id="hold-row" hidden><button id="hold" class="secondary small" type="button">停在下一次请求之前</button></p>
+<div id="rounds"></div>
+<details><summary>运行过程</summary><ol id="log"></ol></details></section>
+</main></body></html>

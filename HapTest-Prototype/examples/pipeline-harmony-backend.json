@@ -1,0 +1,229 @@
+{
+  "source": "C:/Users/<user>/DevEcoStudioProjects/HapTestCalorieFunctionalApi20/backend-source",
+  "files": [
+    "src/main/resources/static/index.html",
+    "src/main/resources/static/css/harmony.css"
+  ],
+  "editable_files": [
+    "src/main/resources/static/index.html",
+    "src/main/resources/static/css/harmony.css"
+  ],
+  "source_ranges": {
+    "src/main/resources/static/index.html": [
+      [
+        1,
+        132
+      ],
+      [
+        1510,
+        1568
+      ],
+      [
+        7214,
+        7217
+      ]
+    ]
+  },
+  "scenario": "caloriebuddies-signup-native-and-cdp",
+  "state_token": "research-backend-source-fresh-launch-v1",
+  "note": "Local research configuration. Rebuilds and deploys the backend loaded by the already installed research HAP. Native proof covers the measured WebView raster and visible interactive centers; system bars are excluded.",
+  "targets": [
+    {
+      "id": "mate70pro-signup",
+      "platform": "harmony",
+      "target": "127.0.0.1:5555",
+      "tool": "C:/Program Files/Huawei/DevEco Studio/sdk/default/openharmony/toolchains/hdc.exe",
+      "viewer_url": "http://127.0.0.1:7793",
+      "bundle": "com.caloriebuddies.harmony",
+      "system_screenshot": true,
+      "native_validation": true,
+      "settle_seconds": 2,
+      "build": {
+        "argv": [
+          "pwsh.exe",
+          "-NoProfile",
+          "-File",
+          "C:/Users/<user>/Desktop/大三上学期/科研课堂/HapTest-Prototype/scripts/research-backend.ps1",
+          "-Action",
+          "Build",
+          "-Source",
+          "{source}"
+        ],
+        "artifact": "target/backend-0.0.1-SNAPSHOT.jar",
+        "timeout": 300
+      },
+      "install": {
+        "argv": [
+          "pwsh.exe",
+          "-NoProfile",
+          "-File",
+          "C:/Users/<user>/Desktop/大三上学期/科研课堂/HapTest-Prototype/scripts/research-backend.ps1",
+          "-Action",
+          "Start",
+          "-Source",
+          "{source}",
+          "-Artifact",
+          "{artifact}",
+          "-Runtime",
+          "C:/Users/<user>/AppData/Local/HapTestResearchBackend"
+        ],
+        "timeout": 90
+      },
+      "setup": [
+        {
+          "argv": [
+            "pwsh.exe",
+            "-NoProfile",
+            "-File",
+            "C:/Users/<user>/Desktop/大三上学期/科研课堂/HapTest-Prototype/scripts/ensure-research-forward.ps1",
+            "-Hdc",
+            "C:/Program Files/Huawei/DevEco Studio/sdk/default/openharmony/toolchains/hdc.exe",
+            "-Target",
+            "127.0.0.1:5555"
+          ],
+          "success_contains": "RESEARCH_FORWARD_READY"
+        },
+        {
+          "argv": [
+            "C:/Program Files/Huawei/DevEco Studio/sdk/default/openharmony/toolchains/hdc.exe",
+            "-t",
+            "127.0.0.1:5555",
+            "shell",
+            "aa",
+            "force-stop",
+            "com.caloriebuddies.harmony"
+          ],
+          "success_contains": "successfully"
+        },
+        {
+          "argv": [
+            "C:/Program Files/Huawei/DevEco Studio/sdk/default/openharmony/toolchains/hdc.exe",
+            "-t",
+            "127.0.0.1:5555",
+            "shell",
+            "bm",
+            "clean",
+            "-n",
+            "com.caloriebuddies.harmony",
+            "-c"
+          ],
+          "success_contains": "successfully"
+        },
+        {
+          "argv": [
+            "C:/Program Files/Huawei/DevEco Studio/sdk/default/openharmony/toolchains/hdc.exe",
+            "-t",
+            "127.0.0.1:5555",
+            "shell",
+            "aa",
+            "start",
+            "-b",
+            "com.caloriebuddies.harmony",
+            "-a",
+            "EntryAbility"
+          ],
+          "success_contains": "successfully"
+        },
+        {
+          "argv": [
+            "pwsh.exe",
+            "-NoProfile",
+            "-Command",
+            "Start-Sleep -Seconds 5"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "action": "tap",
+          "selector": {
+            "text": "SIGN UP",
+            "type": "button"
+          }
+        }
+      ],
+      "checks": [
+        {
+          "action": "assert_visible",
+          "selector": {
+            "text": "Create Your Account",
+            "type": "heading"
+          }
+        },
+        {
+          "action": "assert_in_viewport",
+          "selector": {
+            "description": "Full Name",
+            "type": "textField"
+          }
+        },
+        {
+          "action": "assert_in_viewport",
+          "selector": {
+            "description": "Email",
+            "type": "textField"
+          }
+        },
+        {
+          "action": "assert_in_viewport",
+          "selector": {
+            "description": "Password",
+            "type": "textField"
+          }
+        },
+        {
+          "action": "assert_in_viewport",
+          "selector": {
+            "description": "Confirm Password",
+            "type": "textField"
+          }
+        }
+      ],
+      "webview": {
+        "socket": "auto",
+        "page_url": "http://127.0.0.1:8080/",
+        "source_document": "src/main/resources/static/index.html",
+        "actions": [],
+        "verify_loaded_styles": true,
+        "checks": [
+          {
+            "action": "assert_visible",
+            "selector": "#screen-signup h3"
+          },
+          {
+            "action": "assert_visible",
+            "selector": "#screen-signup input[placeholder='Full Name']"
+          },
+          {
+            "action": "assert_visible",
+            "selector": "#screen-signup input[placeholder='Email']"
+          },
+          {
+            "action": "assert_visible",
+            "selector": "#screen-signup input[placeholder='Password']"
+          },
+          {
+            "action": "assert_visible",
+            "selector": "#screen-signup input[placeholder='Confirm Password']"
+          }
+        ]
+      },
+      "pre_build": [
+        {
+          "argv": [
+            "pwsh.exe",
+            "-NoProfile",
+            "-File",
+            "C:\\Users\\<user>\\Desktop\\大三上学期\\科研课堂\\HapTest-Prototype\\scripts\\research-backend.ps1",
+            "-Action",
+            "Stop",
+            "-Runtime",
+            "C:/Users/<user>/AppData/Local/HapTestResearchBackend"
+          ],
+          "success_contains": "Research backend stopped."
+        }
+      ],
+      "initial_ready_timeout_seconds": 15
+    }
+  ]
+}

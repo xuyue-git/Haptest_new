@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>HapTest Research · 饮食记录样例</title><link rel="stylesheet" href="style.css"></head>
+<body>
+  <main id="dashboard" class="dashboard">
+    <header><span class="eyebrow">CALORIE / RESEARCH FIXTURE</span><h1>今天，好好吃饭。</h1><p class="subtle">独立研究样例 · 固定数据 · 不连接业务账户</p></header>
+    <section class="summary"><span>今日已记录</span><strong>1,280 <small>kcal</small></strong><div class="meter"><i></i></div><span>软件样例目标 1,800 kcal</span></section>
+    <section class="meal"><div class="meal-icon">午</div><div class="meal-info"><span class="eyebrow">12:30 / LUNCH</span><h2 id="meal-name" class="meal-name">香煎鸡胸肉配糙米和时蔬营养午餐</h2><p>520 kcal · 待保存</p></div></section>
+    <p id="status" aria-live="polite">尚未保存</p>
+  </main>
+  <aside id="promo" class="promo">提示：保存前请核对食物份量</aside>
+  <button id="save" class="save" type="button">保存这餐</button>
+  <script>document.querySelector('#save').addEventListener('click', () => { document.querySelector('#status').textContent = '已保存 1 条饮食记录'; });</script>
+</body></html>

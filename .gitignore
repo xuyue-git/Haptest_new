@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+node_modules/
+HapTest-Prototype/.tools/*
+!HapTest-Prototype/.tools/haptest/
+HapTest-Prototype/out/*
+!HapTest-Prototype/out/delivery-tests/
+HapTest-Prototype/out/delivery-tests/full-suite.*
+!HapTest-Prototype/out/harmony-app-qualification-20261018/
+!HapTest-Prototype/out/testing-portal/
+HapTest-Prototype/out/testing-portal/*
+!HapTest-Prototype/out/testing-portal/local-model.json

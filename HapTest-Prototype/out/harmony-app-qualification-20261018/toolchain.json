@@ -1,0 +1,42 @@
+{
+  "node": {
+    "path": "C:/Program Files/Huawei/DevEco Studio/tools/node/node.exe",
+    "version": "18.20.1"
+  },
+  "hvigor": {
+    "path": "C:/Program Files/Huawei/DevEco Studio/tools/hvigor/bin/hvigorw.js",
+    "version": "6.21.1"
+  },
+  "ohpm": {
+    "path": "C:/Program Files/Huawei/DevEco Studio/tools/ohpm/bin/ohpm.bat",
+    "version": "6.0.1"
+  },
+  "java": {
+    "path": "C:/Program Files/Huawei/DevEco Studio/jbr",
+    "version": "21.0.8+1-1038.71-jcef"
+  },
+  "sdk": {
+    "path": "C:/Program Files/Huawei/DevEco Studio/sdk",
+    "version": "6.0.1.112",
+    "api": 21
+  },
+  "session_environment": {
+    "DEVECO_SDK_HOME": "C:/Program Files/Huawei/DevEco Studio/sdk",
+    "JAVA_HOME": "C:/Program Files/Huawei/DevEco Studio/jbr"
+  },
+  "command": [
+    "C:/Program Files/Huawei/DevEco Studio/tools/node/node.exe",
+    "C:/Program Files/Huawei/DevEco Studio/tools/hvigor/bin/hvigorw.js",
+    "--mode",
+    "module",
+    "-p",
+    "product=default",
+    "-p",
+    "module=entry@default",
+    "-p",
+    "buildMode=debug",
+    "assembleHap",
+    "--no-daemon",
+    "--no-parallel"
+  ]
+}

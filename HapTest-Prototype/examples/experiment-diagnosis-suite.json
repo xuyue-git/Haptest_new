@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "name": "meal-layout-localized-exploratory",
+  "template": "meal-demo",
+  "files": [
+    "index.html",
+    "style.css"
+  ],
+  "editable_files": [
+    "style.css"
+  ],
+  "strip_comments": true,
+  "entry": "index.html",
+  "viewports": [
+    [
+      390,
+      844
+    ],
+    [
+      820,
+      900
+    ]
+  ],
+  "checks": [
+    {
+      "action": "assert_in_viewport",
+      "selector": "#save"
+    },
+    {
+      "action": "assert_in_viewport",
+      "selector": "#promo"
+    },
+    {
+      "action": "assert_in_viewport",
+      "selector": "#meal-name"
+    },
+    {
+      "action": "assert_visible",
+      "selector": "#save"
+    },
+    {
+      "action": "click",
+      "selector": "#save"
+    },
+    {
+      "action": "assert_text",
+      "selector": "#status",
+      "value": "已保存 1 条饮食记录"
+    }
+  ],
+  "cases": [
+    {
+      "id": "overflow",
+      "expected_kinds": [
+        "horizontal-overflow"
+      ],
+      "setup_edits": [
+        {
+          "path": "style.css",
+          "old": ".meal-name { width: 150px; white-space: nowrap; overflow: hidden; }",
+          "new": ""
+        },
+        {
+          "path": "style.css",
+          "old": ".promo { bottom: 70px; height: 56px; z-index: 10; }",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "id": "clipping",
+      "expected_kinds": [
+        "text-clipping"
+      ],
+      "setup_edits": [
+        {
+          "path": "style.css",
+          "old": ".dashboard { width: 600px; }",
+          "new": ""
+        },
+        {
+          "path": "style.css",
+          "old": ".promo { bottom: 70px; height: 56px; z-index: 10; }",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "id": "occlusion",
+      "expected_kinds": [
+        "occlusion"
+      ],
+      "setup_edits": [
+        {
+          "path": "style.css",
+          "old": ".dashboard { width: 600px; }",
+          "new": ""
+        },
+        {
+          "path": "style.css",
+          "old": ".meal-name { width: 150px; white-space: nowrap; overflow: hidden; }",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "id": "combined",
+      "expected_kinds": [
+        "horizontal-overflow",
+        "text-clipping",
+        "occlusion"
+      ],
+      "setup_edits": []
+    }
+  ],
+  "evidence_format": "compact-cssom-v2",
+  "modes": [
+    "source-only",
+    "source-and-evidence",
+    "source-and-diagnosis"
+  ]
+}

@@ -1,0 +1,27 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f2f5f0; color: #172f2b; font: 16px/1.6 "Microsoft YaHei", sans-serif; }
+.dashboard { width: min(100%, 720px); margin: 0 auto; padding: 32px 24px 190px; }
+header { margin-bottom: 30px; }
+.eyebrow { font-size: 11px; letter-spacing: 1.5px; color: #5a7468; }
+h1 { margin: 10px 0 4px; font-size: 30px; letter-spacing: -1px; }
+.subtle { font-size: 12px; color: #6b7b72; }
+.summary { border-radius: 20px; padding: 24px; background: #174c3f; color: #f3f8dc; }
+.summary span { display: block; font-size: 13px; opacity: .8; }
+.summary strong { font-size: 50px; font-weight: 500; }
+.summary small { font-size: 18px; }
+.meter { height: 6px; border-radius: 10px; background: #ffffff30; margin: 12px 0; }
+.meter i { display: block; width: 71%; height: 100%; background: #d7e89c; border-radius: inherit; }
+.meal { display: flex; gap: 16px; padding: 22px; background: white; border-radius: 20px; margin-top: 20px; }
+.meal-icon { flex: 0 0 44px; height: 44px; border-radius: 12px; background: #edf3db; text-align: center; line-height: 44px; }
+.meal-info { min-width: 0; }
+.meal-name { margin: 4px 0; font-size: 18px; }
+.meal p { color: #6b7b72; font-size: 13px; margin: 5px 0; }
+#status { font-size: 14px; padding: 10px; color: #496557; }
+.save { position: fixed; bottom: 70px; left: 24px; width: calc(100% - 48px); height: 56px; border: 0; border-radius: 14px; background: #d8e99c; color: #173d31; font: bold 17px "Microsoft YaHei", sans-serif; cursor: pointer; }
+.promo { position: fixed; bottom: 140px; left: 24px; width: calc(100% - 48px); height: 48px; line-height: 48px; border-radius: 12px; background: #fff0d7; text-align: center; font-size: 13px; }
+@media (max-width: 480px) {
+  /* Deliberate research faults. Do not copy into the production app. */
+  .dashboard { width: 600px; }
+  .meal-name { width: 150px; white-space: nowrap; overflow: hidden; }
+  .promo { bottom: 70px; height: 56px; z-index: 10; }
+}
