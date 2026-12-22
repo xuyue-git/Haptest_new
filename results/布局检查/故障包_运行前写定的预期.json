@@ -1,0 +1,61 @@
+{
+  "written_before_device_run": true,
+  "author": "same as the checker; not independent",
+  "faults": [
+    {
+      "id": "F1",
+      "page": "editor",
+      "control": "添加标签",
+      "cause": "标签输入框固定 340vp",
+      "expect": {
+        "phone": "fault",
+        "tablet": "ok",
+        "2in1": "ok"
+      }
+    },
+    {
+      "id": "F2",
+      "page": "settings",
+      "control": "保存",
+      "cause": "保存按钮固定左偏移 320vp",
+      "expect": {
+        "phone": "fault",
+        "tablet": "ok",
+        "2in1": "ok"
+      }
+    },
+    {
+      "id": "F3",
+      "page": "search",
+      "control": "搜索笔记标题或正文",
+      "cause": "搜索框固定 196vp，宽屏不随窗口变宽",
+      "expect": {
+        "phone": "ok",
+        "tablet": "not-covered",
+        "2in1": "not-covered"
+      }
+    },
+    {
+      "id": "F4",
+      "page": "main",
+      "control": "立即同步",
+      "cause": "侧栏固定 688vp 高",
+      "expect": {
+        "phone": "ok",
+        "tablet": "fault",
+        "2in1": "fault"
+      }
+    },
+    {
+      "id": "F5",
+      "page": "editor",
+      "control": "删除",
+      "cause": "预览按钮使用平板坐标",
+      "expect": {
+        "phone": "fault",
+        "tablet": "ok",
+        "2in1": "ok"
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+[
+ {
+  "restartedBeforeEachReturn": false,
+  "run": "phone-r0-1",
+  "verdict": "captured",
+  "hap": "b8ad89f585aff72392028a6946f953268d1479eb32cb66540201f5cbbb9f78e8",
+  "returns": 20,
+  "oldRightAfter": 0,
+  "oldLater": 0,
+  "cycles": []
+ },
+ {
+  "restartedBeforeEachReturn": false,
+  "run": "phone-r2-1",
+  "verdict": "captured",
+  "hap": "33fe7528707a67cea782e55749fa04484e4383fc20e7b7e822d764aee4eb6ca4",
+  "returns": 20,
+  "oldRightAfter": 0,
+  "oldLater": 0,
+  "cycles": []
+ },
+ {
+  "restartedBeforeEachReturn": false,
+  "run": "tablet-r0-1",
+  "verdict": "captured",
+  "hap": "b8ad89f585aff72392028a6946f953268d1479eb32cb66540201f5cbbb9f78e8",
+  "returns": 20,
+  "oldRightAfter": 0,
+  "oldLater": 0,
+  "cycles": []
+ },
+ {
+  "restartedBeforeEachReturn": false,
+  "run": "tablet-r2-1",
+  "verdict": "captured",
+  "hap": "33fe7528707a67cea782e55749fa04484e4383fc20e7b7e822d764aee4eb6ca4",
+  "returns": 20,
+  "oldRightAfter": 0,
+  "oldLater": 0,
+  "cycles": []
+ },
+ {
+  "restartedBeforeEachReturn": true,
+  "run": "phone-r0-1",
+  "verdict": "captured",
+  "hap": "b8ad89f585aff72392028a6946f953268d1479eb32cb66540201f5cbbb9f78e8",
+  "returns": 20,
+  "oldRightAfter": 1,
+  "oldLater": 1,
+  "cycles": [
+   5
+  ]
+ },
+ {
+  "restartedBeforeEachReturn": true,
+  "run": "phone-r2-1",
+  "verdict": "captured",
+  "hap": "33fe7528707a67cea782e55749fa04484e4383fc20e7b7e822d764aee4eb6ca4",
+  "returns": 20,
+  "oldRightAfter": 0,
+  "oldLater": 0,
+  "cycles": []
+ },
+ {
+  "restartedBeforeEachReturn": true,
+  "run": "tablet-r0-1",
+  "verdict": "captured",
+  "hap": "b8ad89f585aff72392028a6946f953268d1479eb32cb66540201f5cbbb9f78e8",
+  "returns": 20,
+  "oldRightAfter": 0,
+  "oldLater": 0,
+  "cycles": []
+ },
+ {
+  "restartedBeforeEachReturn": true,
+  "run": "tablet-r2-1",
+  "verdict": "captured",
+  "hap": "33fe7528707a67cea782e55749fa04484e4383fc20e7b7e822d764aee4eb6ca4",
+  "returns": 20,
+  "oldRightAfter": 0,
+  "oldLater": 0,
+  "cycles": []
+ }
+]

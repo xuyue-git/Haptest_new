@@ -1,0 +1,24 @@
+{
+ "tests": 612,
+ "passed": 602,
+ "failures": 0,
+ "errors": 0,
+ "skipped": 10,
+ "skipReasons": [
+  "PowerShell 7 research backend",
+  "PowerShell 7 research backend",
+  "PowerShell 7 research backend",
+  "PowerShell 7 research backend",
+  "PowerShell 7 research backend",
+  "Host cannot create symlinks",
+  "PowerShell 7 research forwarding",
+  "PowerShell 7 research forwarding",
+  "PowerShell 7 research forwarding",
+  "PowerShell 7 research forwarding"
+ ],
+ "successful": true,
+ "elapsedSeconds": 109.031,
+ "blockedExternalAttempts": [],
+ "inferenceRequests": 0,
+ "scope": "current offline tool suite; not native or live model acceptance"
+}

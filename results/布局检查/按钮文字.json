@@ -1,0 +1,1160 @@
+{
+ "code": {
+  "haprepair/layout_report.py": "836bec70a3ce0607f48a1cbbebe69630ceaa40669fc08e535b11a40cf3b557d1",
+  "haprepair/layout_consistency.py": "9d8a559411ea1a147d31de769aa1804477694887d825235ed589b306a8753e19",
+  "scripts/label_corpus.py": "7f4582c1db393221f61a4e3af41923b22e4d0b7ed8cf5145e2654239c0e0db71"
+ },
+ "corpora": {
+  "dual-repair": {
+   "pages": 230,
+   "buttons": {
+    "phone": {
+     "painted": 1408,
+     "missing": 118,
+     "not-measured": 124
+    },
+    "tablet": {
+     "painted": 1968,
+     "missing": 116,
+     "not-measured": 124,
+     "unconfirmed": 22
+    },
+    "2in1": {
+     "painted": 2066,
+     "missing": 118,
+     "not-measured": 127
+    }
+   },
+   "findings": [
+    {
+     "label": "×",
+     "classification": "shared_layout_issue",
+     "states": {
+      "phone": "missing",
+      "tablet": "missing",
+      "2in1": "missing"
+     },
+     "pages": 58,
+     "first": "main-after-start@0001"
+    },
+    {
+     "label": "⟳",
+     "classification": "shared_layout_issue",
+     "states": {
+      "phone": "missing",
+      "tablet": "missing",
+      "2in1": "missing"
+     },
+     "pages": 58,
+     "first": "main-after-start@0001"
+    },
+    {
+     "label": "← 返回",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 2,
+     "first": "button------before@0033"
+    },
+    {
+     "label": "搜索",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 2,
+     "first": "open-search-result-B-before@0146"
+    },
+    {
+     "label": "<>",
+     "classification": "insufficient_evidence",
+     "states": {
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "button------before@0033"
+    },
+    {
+     "label": "B",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "button------before@0033"
+    },
+    {
+     "label": "H",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "button------before@0033"
+    },
+    {
+     "label": "S",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "button------before@0033"
+    },
+    {
+     "label": "{ }",
+     "classification": "insufficient_evidence",
+     "states": {
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "button------before@0033"
+    },
+    {
+     "label": "• 列表",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "button------before@0033"
+    },
+    {
+     "label": "☑ 待办",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "button------before@0033"
+    },
+    {
+     "label": "保存",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "button------before@0033"
+    },
+    {
+     "label": "删除",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "button------before@0033"
+    },
+    {
+     "label": "添加标签",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "button------before@0033"
+    },
+    {
+     "label": "预览",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "button------before@0033"
+    },
+    {
+     "label": "📎 附件",
+     "classification": "insufficient_evidence",
+     "states": {
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "button------before@0033"
+    },
+    {
+     "label": "🔗",
+     "classification": "insufficient_evidence",
+     "states": {
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "button------before@0033"
+    },
+    {
+     "label": "🖼 图片",
+     "classification": "insufficient_evidence",
+     "states": {
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "button------before@0033"
+    },
+    {
+     "label": "+ 新建笔记",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "open-HapTestHealthy-before@0236"
+    },
+    {
+     "label": "×",
+     "classification": "scope_undetermined",
+     "states": {
+      "phone": "missing",
+      "tablet": "unconfirmed",
+      "2in1": "missing"
+     },
+     "pages": 1,
+     "first": "open-HapTestHealthy-before@0236"
+    },
+    {
+     "label": "⟳",
+     "classification": "scope_undetermined",
+     "states": {
+      "phone": "missing",
+      "tablet": "unconfirmed",
+      "2in1": "missing"
+     },
+     "pages": 1,
+     "first": "open-HapTestHealthy-before@0236"
+    },
+    {
+     "label": "设置",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "open-HapTestHealthy-before@0236"
+    }
+   ],
+   "smallest_painted": {
+    "S": 0.221,
+    "B": 0.246,
+    "H": 0.257,
+    "{ }": 0.382,
+    "🔗": 0.404,
+    "<>": 0.421,
+    "预览": 0.768,
+    "搜索": 0.77,
+    "删除": 0.77,
+    "设置": 0.777,
+    "保存": 0.778,
+    "• 列表": 1.132
+   }
+  },
+  "manual-reference": {
+   "pages": 228,
+   "buttons": {
+    "phone": {
+     "painted": 1392,
+     "missing": 114,
+     "not-measured": 123,
+     "unconfirmed": 5
+    },
+    "tablet": {
+     "painted": 1955,
+     "missing": 116,
+     "not-measured": 123,
+     "unconfirmed": 15
+    },
+    "2in1": {
+     "painted": 2048,
+     "missing": 116,
+     "not-measured": 126
+    }
+   },
+   "findings": [
+    {
+     "label": "×",
+     "classification": "shared_layout_issue",
+     "states": {
+      "phone": "missing",
+      "tablet": "missing",
+      "2in1": "missing"
+     },
+     "pages": 57,
+     "first": "main-after-start@0001"
+    },
+    {
+     "label": "⟳",
+     "classification": "shared_layout_issue",
+     "states": {
+      "phone": "missing",
+      "tablet": "missing",
+      "2in1": "missing"
+     },
+     "pages": 57,
+     "first": "main-after-start@0001"
+    },
+    {
+     "label": "<>",
+     "classification": "insufficient_evidence",
+     "states": {
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "button------before@0033"
+    },
+    {
+     "label": "B",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "button------before@0033"
+    },
+    {
+     "label": "H",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "button------before@0033"
+    },
+    {
+     "label": "S",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "button------before@0033"
+    },
+    {
+     "label": "{ }",
+     "classification": "insufficient_evidence",
+     "states": {
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "button------before@0033"
+    },
+    {
+     "label": "• 列表",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "button------before@0033"
+    },
+    {
+     "label": "← 返回",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "button------before@0033"
+    },
+    {
+     "label": "☑ 待办",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "button------before@0033"
+    },
+    {
+     "label": "保存",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "button------before@0033"
+    },
+    {
+     "label": "删除",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "button------before@0033"
+    },
+    {
+     "label": "添加标签",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "button------before@0033"
+    },
+    {
+     "label": "预览",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "button------before@0033"
+    },
+    {
+     "label": "📎 附件",
+     "classification": "insufficient_evidence",
+     "states": {
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "button------before@0033"
+    },
+    {
+     "label": "🔗",
+     "classification": "insufficient_evidence",
+     "states": {
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "button------before@0033"
+    },
+    {
+     "label": "🖼 图片",
+     "classification": "insufficient_evidence",
+     "states": {
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "button------before@0033"
+    },
+    {
+     "label": "+ 新建笔记",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "unconfirmed",
+      "tablet": "painted",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "open-HapTestAlphaEdited-before@0181"
+    },
+    {
+     "label": "×",
+     "classification": "scope_undetermined",
+     "states": {
+      "phone": "unconfirmed",
+      "tablet": "missing",
+      "2in1": "missing"
+     },
+     "pages": 1,
+     "first": "open-HapTestAlphaEdited-before@0181"
+    },
+    {
+     "label": "⟳",
+     "classification": "scope_undetermined",
+     "states": {
+      "phone": "unconfirmed",
+      "tablet": "missing",
+      "2in1": "missing"
+     },
+     "pages": 1,
+     "first": "open-HapTestAlphaEdited-before@0181"
+    },
+    {
+     "label": "搜索",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "unconfirmed",
+      "tablet": "painted",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "open-HapTestAlphaEdited-before@0181"
+    },
+    {
+     "label": "设置",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "unconfirmed",
+      "tablet": "painted",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "open-HapTestAlphaEdited-before@0181"
+    }
+   ],
+   "smallest_painted": {
+    "S": 0.221,
+    "B": 0.246,
+    "H": 0.257,
+    "{ }": 0.382,
+    "🔗": 0.404,
+    "<>": 0.421,
+    "预览": 0.768,
+    "搜索": 0.77,
+    "删除": 0.77,
+    "设置": 0.777,
+    "保存": 0.778,
+    "• 列表": 1.132
+   }
+  },
+  "literal-baseline": {
+   "pages": 73,
+   "buttons": {
+    "phone": {
+     "painted": 367,
+     "missing": 18,
+     "not-measured": 28
+    },
+    "tablet": {
+     "painted": 507,
+     "missing": 18,
+     "not-measured": 28
+    },
+    "2in1": {
+     "painted": 519,
+     "missing": 18,
+     "not-measured": 28
+    }
+   },
+   "findings": [
+    {
+     "label": "×",
+     "classification": "shared_layout_issue",
+     "states": {
+      "phone": "missing",
+      "tablet": "missing",
+      "2in1": "missing"
+     },
+     "pages": 9,
+     "first": "main-after-start@0001"
+    },
+    {
+     "label": "⟳",
+     "classification": "shared_layout_issue",
+     "states": {
+      "phone": "missing",
+      "tablet": "missing",
+      "2in1": "missing"
+     },
+     "pages": 9,
+     "first": "main-after-start@0001"
+    }
+   ],
+   "smallest_painted": {
+    "S": 0.229,
+    "B": 0.246,
+    "H": 0.257,
+    "{ }": 0.382,
+    "🔗": 0.404,
+    "<>": 0.426,
+    "搜索": 0.77,
+    "预览": 0.77,
+    "设置": 0.777,
+    "保存": 0.778,
+    "删除": 0.787,
+    "• 列表": 1.132
+   }
+  },
+  "literal-reference": {
+   "pages": 69,
+   "buttons": {
+    "phone": {
+     "painted": 359,
+     "missing": 18,
+     "not-measured": 28
+    },
+    "tablet": {
+     "painted": 499,
+     "missing": 18,
+     "not-measured": 28
+    },
+    "2in1": {
+     "painted": 511,
+     "missing": 18,
+     "not-measured": 28
+    }
+   },
+   "findings": [
+    {
+     "label": "×",
+     "classification": "shared_layout_issue",
+     "states": {
+      "phone": "missing",
+      "tablet": "missing",
+      "2in1": "missing"
+     },
+     "pages": 9,
+     "first": "main-after-start@0001"
+    },
+    {
+     "label": "⟳",
+     "classification": "shared_layout_issue",
+     "states": {
+      "phone": "missing",
+      "tablet": "missing",
+      "2in1": "missing"
+     },
+     "pages": 9,
+     "first": "main-after-start@0001"
+    }
+   ],
+   "smallest_painted": {
+    "S": 0.229,
+    "B": 0.246,
+    "H": 0.257,
+    "{ }": 0.382,
+    "🔗": 0.404,
+    "<>": 0.426,
+    "搜索": 0.77,
+    "预览": 0.77,
+    "设置": 0.777,
+    "保存": 0.778,
+    "删除": 0.787,
+    "• 列表": 1.132
+   }
+  },
+  "fixed": {
+   "pages": 230,
+   "buttons": {
+    "phone": {
+     "painted": 2074,
+     "not-measured": 124,
+     "unconfirmed": 32
+    },
+    "tablet": {
+     "painted": 2056,
+     "not-measured": 124,
+     "unconfirmed": 50
+    },
+    "2in1": {
+     "painted": 2184,
+     "not-measured": 127
+    }
+   },
+   "findings": [
+    {
+     "label": "搜索",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "unconfirmed",
+      "tablet": "painted",
+      "2in1": "painted"
+     },
+     "pages": 4,
+     "first": "open-HapTestAlpha-before@0031"
+    },
+    {
+     "label": "+ 新建笔记",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "unconfirmed",
+      "tablet": "painted",
+      "2in1": "painted"
+     },
+     "pages": 3,
+     "first": "open-HapTestAlpha-before@0031"
+    },
+    {
+     "label": "×",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "unconfirmed",
+      "tablet": "painted",
+      "2in1": "painted"
+     },
+     "pages": 3,
+     "first": "open-HapTestAlpha-before@0031"
+    },
+    {
+     "label": "⟳",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "unconfirmed",
+      "tablet": "painted",
+      "2in1": "painted"
+     },
+     "pages": 3,
+     "first": "open-HapTestAlpha-before@0031"
+    },
+    {
+     "label": "设置",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "unconfirmed",
+      "tablet": "painted",
+      "2in1": "painted"
+     },
+     "pages": 3,
+     "first": "open-HapTestAlpha-before@0031"
+    },
+    {
+     "label": "<>",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 2,
+     "first": "focus-title-before@0088"
+    },
+    {
+     "label": "B",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 2,
+     "first": "focus-title-before@0088"
+    },
+    {
+     "label": "H",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 2,
+     "first": "focus-title-before@0088"
+    },
+    {
+     "label": "S",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 2,
+     "first": "focus-title-before@0088"
+    },
+    {
+     "label": "{ }",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 2,
+     "first": "focus-title-before@0088"
+    },
+    {
+     "label": "• 列表",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 2,
+     "first": "focus-title-before@0088"
+    },
+    {
+     "label": "← 返回",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 2,
+     "first": "focus-title-before@0088"
+    },
+    {
+     "label": "☑ 待办",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 2,
+     "first": "focus-title-before@0088"
+    },
+    {
+     "label": "保存",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 2,
+     "first": "focus-title-before@0088"
+    },
+    {
+     "label": "删除",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 2,
+     "first": "focus-title-before@0088"
+    },
+    {
+     "label": "添加标签",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 2,
+     "first": "focus-title-before@0088"
+    },
+    {
+     "label": "预览",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 2,
+     "first": "focus-title-before@0088"
+    },
+    {
+     "label": "📎 附件",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 2,
+     "first": "focus-title-before@0088"
+    },
+    {
+     "label": "🔗",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 2,
+     "first": "focus-title-before@0088"
+    },
+    {
+     "label": "🖼 图片",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 2,
+     "first": "focus-title-before@0088"
+    },
+    {
+     "label": "← 返回",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "unconfirmed",
+      "tablet": "painted",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "open-search-result-B-before@0147"
+    },
+    {
+     "label": "<>",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "unconfirmed",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "focus-title-before@0150"
+    },
+    {
+     "label": "B",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "unconfirmed",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "focus-title-before@0150"
+    },
+    {
+     "label": "H",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "unconfirmed",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "focus-title-before@0150"
+    },
+    {
+     "label": "S",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "unconfirmed",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "focus-title-before@0150"
+    },
+    {
+     "label": "{ }",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "unconfirmed",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "focus-title-before@0150"
+    },
+    {
+     "label": "• 列表",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "unconfirmed",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "focus-title-before@0150"
+    },
+    {
+     "label": "← 返回",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "unconfirmed",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "focus-title-before@0150"
+    },
+    {
+     "label": "☑ 待办",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "unconfirmed",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "focus-title-before@0150"
+    },
+    {
+     "label": "保存",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "unconfirmed",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "focus-title-before@0150"
+    },
+    {
+     "label": "删除",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "unconfirmed",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "focus-title-before@0150"
+    },
+    {
+     "label": "添加标签",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "unconfirmed",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "focus-title-before@0150"
+    },
+    {
+     "label": "预览",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "unconfirmed",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "focus-title-before@0150"
+    },
+    {
+     "label": "📎 附件",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "unconfirmed",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "focus-title-before@0150"
+    },
+    {
+     "label": "🔗",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "unconfirmed",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "focus-title-before@0150"
+    },
+    {
+     "label": "🖼 图片",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "unconfirmed",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "focus-title-before@0150"
+    },
+    {
+     "label": "+ 新建笔记",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "main-before-create-T@0208"
+    },
+    {
+     "label": "×",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "main-before-create-T@0208"
+    },
+    {
+     "label": "⟳",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "main-before-create-T@0208"
+    },
+    {
+     "label": "搜索",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "main-before-create-T@0208"
+    },
+    {
+     "label": "设置",
+     "classification": "insufficient_evidence",
+     "states": {
+      "phone": "painted",
+      "tablet": "unconfirmed",
+      "2in1": "painted"
+     },
+     "pages": 1,
+     "first": "main-before-create-T@0208"
+    }
+   ],
+   "smallest_painted": {
+    "S": 0.221,
+    "B": 0.246,
+    "H": 0.257,
+    "×": 0.356,
+    "{ }": 0.382,
+    "🔗": 0.404,
+    "<>": 0.421,
+    "⟳": 0.449,
+    "预览": 0.768,
+    "搜索": 0.77,
+    "删除": 0.77,
+    "设置": 0.777
+   }
+  }
+ }
+}

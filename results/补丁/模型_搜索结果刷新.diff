@@ -1,0 +1,15 @@
+--- a/entry/src/main/ets/pages/NoteSearch.ets
++++ b/entry/src/main/ets/pages/NoteSearch.ets
+@@ -87,6 +87,12 @@
+     .backgroundColor('#FFFFFF')
+   }
+ 
++  onPageShow(): void {
++    if (this.searched) {
++      this.runSearch();
++    }
++  }
++
+   private runSearch(): void {
+     const q: string = this.query.trim();
+     if (q === '') {

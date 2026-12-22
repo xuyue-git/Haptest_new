@@ -1,0 +1,66 @@
+{
+ "hapSHA256": "4a911cb0c71d2cf6a8405fe5427ed61ff6c23508a9f0b860208f294755c9e2bb",
+ "tasks": {
+  "phone": {
+   "N01-create-save-reopen": "passed",
+   "N02-edit-restart": "passed",
+   "N03-explicit-search": "passed",
+   "N04-search-return-freshness": "passed",
+   "N05-delete-cancel": "passed",
+   "N06-delete-confirm": "passed",
+   "N07-trash-create-ownership": "passed",
+   "N08-healthy-survival": "passed"
+  },
+  "tablet": {
+   "N01-create-save-reopen": "passed",
+   "N02-edit-restart": "passed",
+   "N03-explicit-search": "passed",
+   "N04-search-return-freshness": "passed",
+   "N05-delete-cancel": "passed",
+   "N06-delete-confirm": "passed",
+   "N07-trash-create-ownership": "passed",
+   "N08-healthy-survival": "passed"
+  },
+  "2in1": {
+   "N01-create-save-reopen": "passed",
+   "N02-edit-restart": "passed",
+   "N03-explicit-search": "passed",
+   "N04-search-return-freshness": "passed",
+   "N05-delete-cancel": "passed",
+   "N06-delete-confirm": "passed",
+   "N07-trash-create-ownership": "passed",
+   "N08-healthy-survival": "passed"
+  }
+ },
+ "editor": {
+  "phone": {
+   "pages": 93,
+   "allVisible": 93,
+   "oneRow": 0,
+   "other": []
+  },
+  "tablet": {
+   "pages": 93,
+   "allVisible": 93,
+   "oneRow": 93,
+   "other": []
+  },
+  "2in1": {
+   "pages": 119,
+   "allVisible": 119,
+   "oneRow": 119,
+   "other": []
+  }
+ },
+ "alignedPages": 230,
+ "notInspectable": [],
+ "undecided": 3,
+ "findings": {},
+ "acceptance": {
+  "phoneAllVisible": true,
+  "wideAllVisibleOneRow": true,
+  "noNewFinding": true,
+  "tasks24": true
+ },
+ "accepted": true
+}

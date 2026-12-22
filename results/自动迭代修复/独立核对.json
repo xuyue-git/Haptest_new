@@ -1,0 +1,163 @@
+{
+ "run": "formal1",
+ "accepted": false,
+ "testedVersion": 2,
+ "loopStatus": "abstained",
+ "toolbarAccepted": true,
+ "problems": [
+  "new findings"
+ ],
+ "tasksPassed": 24,
+ "alignedPages": 230,
+ "newFindings": [
+  [
+   "button------after@0179",
+   "cross_device_layout_difference",
+   "控件先后顺序"
+  ],
+  [
+   "button------after@0241",
+   "cross_device_layout_difference",
+   "控件先后顺序"
+  ],
+  [
+   "main-after-reopen@0242",
+   "cross_device_layout_difference",
+   "控件先后顺序"
+  ],
+  [
+   "main-before-open@0243",
+   "cross_device_layout_difference",
+   "控件先后顺序"
+  ],
+  [
+   "open-HapTestCharlie-before@0244",
+   "cross_device_layout_difference",
+   "控件先后顺序"
+  ]
+ ],
+ "devices": {
+  "phone": {
+   "tasks": {
+    "N01-create-save-reopen": "passed",
+    "N02-edit-restart": "passed",
+    "N03-explicit-search": "passed",
+    "N04-search-return-freshness": "passed",
+    "N05-delete-cancel": "passed",
+    "N06-delete-confirm": "passed",
+    "N07-trash-create-ownership": "passed",
+    "N08-healthy-survival": "passed"
+   },
+   "interruptedRuns": 0,
+   "editorPages": 93,
+   "withKeyboard": 36,
+   "smallestGap": 21,
+   "rowCounts": {
+    "2": 93
+   },
+   "notFullyVisible": {}
+  },
+  "tablet": {
+   "tasks": {
+    "N01-create-save-reopen": "passed",
+    "N02-edit-restart": "passed",
+    "N03-explicit-search": "passed",
+    "N04-search-return-freshness": "passed",
+    "N05-delete-cancel": "passed",
+    "N06-delete-confirm": "passed",
+    "N07-trash-create-ownership": "passed",
+    "N08-healthy-survival": "passed"
+   },
+   "interruptedRuns": 0,
+   "editorPages": 93,
+   "withKeyboard": 36,
+   "smallestGap": 13,
+   "rowCounts": {
+    "1": 93
+   },
+   "notFullyVisible": {}
+  },
+  "2in1": {
+   "tasks": {
+    "N01-create-save-reopen": "passed",
+    "N02-edit-restart": "passed",
+    "N03-explicit-search": "passed",
+    "N04-search-return-freshness": "passed",
+    "N05-delete-cancel": "passed",
+    "N06-delete-confirm": "passed",
+    "N07-trash-create-ownership": "passed",
+    "N08-healthy-survival": "passed"
+   },
+   "interruptedRuns": 0,
+   "editorPages": 46,
+   "withKeyboard": 73,
+   "smallestGap": 11,
+   "rowCounts": {
+    "1": 46
+   },
+   "notFullyVisible": {}
+  }
+ },
+ "changedFiles": [
+  "AppScope/app.json5",
+  "entry/src/main/ets/pages/NoteEditor.ets"
+ ],
+ "diff": [
+  "--- a/entry/src/main/ets/pages/NoteEditor.ets",
+  "+++ b/entry/src/main/ets/pages/NoteEditor.ets",
+  "@@ -4,2 +4,3 @@",
+  " import { picker } from '@kit.CoreFileKit';",
+  "+import { LengthMetrics } from '@kit.ArkUI';",
+  " import { I18n } from '../common/I18n';",
+  "@@ -211,4 +212,3 @@",
+  "         // Markdown 格式化工具栏",
+  "-        Scroll() {",
+  "-          Row({ space: 6 }) {",
+  "+        Flex({ wrap: FlexWrap.Wrap, justifyContent: FlexAlign.Start, space: { main: LengthMetrics.vp(6), cross: LengthMetrics.vp(6) } }) {",
+  "             Button('B').fontSize(13).fontWeight(FontWeight.Bold).height(30)",
+  "@@ -246,10 +246,5 @@",
+  "               .onClick(() => { this.pickDocument(); })",
+  "-          }",
+  "-          .padding({ left: 12, right: 12 })",
+  "-        }",
+  "-        .scrollable(ScrollDirection.Horizontal)",
+  "-        .scrollBar(BarState.Off)",
+  "+        }",
+  "+        .padding({ left: 12, right: 12 })",
+  "         .width('100%')",
+  "-        .height(40)",
+  "-        .align(Alignment.Start)",
+  " "
+ ],
+ "replies": [
+  {
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 1369,
+    "completion_tokens": 6090,
+    "total_tokens": 7459
+   },
+   "model": "DeepSeek-V4.1-Flash"
+  },
+  {
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 1473,
+    "completion_tokens": 1591,
+    "total_tokens": 3064
+   },
+   "model": "DeepSeek-V4.1-Flash"
+  },
+  {
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 1407,
+    "completion_tokens": 4972,
+    "total_tokens": 6379
+   },
+   "model": "DeepSeek-V4.1-Flash"
+  }
+ ],
+ "handWrittenReplies": false,
+ "hapSHA256": "33fe7528707a67cea782e55749fa04484e4383fc20e7b7e822d764aee4eb6ca4"
+}

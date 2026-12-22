@@ -1,0 +1,36 @@
+{
+  "case": "L01-phone-editor-toolbar",
+  "endpoint": "https://diandiangpt.top/v1/chat/completions",
+  "model": "DeepSeek-V4.1-Flash",
+  "authorized": false,
+  "maxRequests": 1,
+  "automaticRetries": 0,
+  "images": 0,
+  "maxOutputTokens": 2048,
+  "requestTimeoutSeconds": 180,
+  "bodyBytes": 4964,
+  "bodySHA256": "ed59e06e8685418943bfb3b4a8ca29081940f39c3cb40694a1d9ceba91dee9db",
+  "reportPage": "button--------after@0004",
+  "sourceFile": "entry/src/main/ets/pages/NoteEditor.ets",
+  "sourceRanges": [
+    [
+      1,
+      10
+    ],
+    [
+      212,
+      254
+    ]
+  ],
+  "acceptance": [
+    "finish_reason is stop and the reply is one complete JSON object",
+    "1 to 4 edits inside the supplied lines",
+    "every button keeps its order, label, size, colours and action",
+    "the isolated source copy builds",
+    "all 11 toolbar buttons are fully visible on the phone emulator without scrolling",
+    "on the tablet and 2in1 emulators they stay fully visible on one row",
+    "no new layout finding on the aligned pages of the three emulators",
+    "the same eight functional tasks pass on all three emulators"
+  ],
+  "failureRule": "Any unmet item counts as a failed repair. No second request, no hand edit of the reply."
+}

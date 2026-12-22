@@ -1,0 +1,34 @@
+--- a/entry/src/main/ets/pages/NoteEditor.ets
++++ b/entry/src/main/ets/pages/NoteEditor.ets
+@@ -1,2 +1,2 @@
+ TextInput({ placeholder: I18n.attachTagHint, text: this.tagInput })
+-          .layoutWeight(1)
++          .width(340)
+--- a/entry/src/main/ets/pages/Settings.ets
++++ b/entry/src/main/ets/pages/Settings.ets
+@@ -1,2 +1,2 @@
+ Button(I18n.syncSave)
+-            .margin({ top: 18 })
++            .margin({ top: 18, left: 320 })
+--- a/entry/src/main/ets/pages/NoteSearch.ets
++++ b/entry/src/main/ets/pages/NoteSearch.ets
+@@ -1,2 +1,2 @@
+ TextInput({ placeholder: I18n.searchHint, text: this.query })
+-          .layoutWeight(1)
++          .width(196)
+--- a/entry/src/main/ets/pages/Index.ets
++++ b/entry/src/main/ets/pages/Index.ets
+@@ -1,5 +1,5 @@
+     .width('42%')
+-    .height('100%')
++    .height(688)
+     .backgroundColor('#FFFFFF')
+   }
+ 
+--- a/entry/src/main/ets/pages/NoteEditor.ets
++++ b/entry/src/main/ets/pages/NoteEditor.ets
+@@ -1,3 +1,3 @@
+-          .margin({ right: 8 })
++          .position({ x: 240, y: 10 })
+           .onClick(() => {
+             this.showPreview = !this.showPreview;

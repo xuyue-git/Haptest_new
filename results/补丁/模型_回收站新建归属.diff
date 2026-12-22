@@ -1,0 +1,11 @@
+--- a/entry/src/main/ets/pages/Index.ets
++++ b/entry/src/main/ets/pages/Index.ets
+@@ -715,7 +715,7 @@
+   }
+ 
+   private createNote(): void {
+-    const note: Note = newNote(this.store.selectedFolderId, I18n.untitled, '');
++    const note: Note = newNote(this.store.selectedFolderId === TRASH_VIEW_ID ? '' : this.store.selectedFolderId, I18n.untitled, '');
+     noteRepo.upsert(note)
+       .then(() => {
+         this.openNote(note.id);

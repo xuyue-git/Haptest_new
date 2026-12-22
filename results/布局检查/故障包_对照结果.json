@@ -1,0 +1,3374 @@
+{
+ "hap_sha256": "39efbf70b1aa97a5c42d339dcc0a6b73fec2d21d014d7519ce07ac3c476b8859",
+ "contract_sha256": "a2e83678eba750f03d6db0c397bb66e837c3913416b71d7a7a0b33b1d3a09398",
+ "analyzer_sha256": "9d8a559411ea1a147d31de769aa1804477694887d825235ed589b306a8753e19",
+ "faults": [
+  {
+   "id": "F1",
+   "control": "添加标签",
+   "cause": "标签输入框固定 340vp",
+   "expected": {
+    "phone": "fault",
+    "tablet": "ok",
+    "2in1": "ok"
+   },
+   "actual": {
+    "phone": [
+     [
+      "fault",
+      [
+       "outside-window"
+      ]
+     ]
+    ],
+    "tablet": [
+     [
+      "visible",
+      []
+     ]
+    ],
+    "2in1": [
+     [
+      "visible",
+      []
+     ]
+    ]
+   },
+   "status": [
+    "failed"
+   ],
+   "matches_contract": true,
+   "label_check": [],
+   "content_flags_control": []
+  },
+  {
+   "id": "F2",
+   "control": "保存",
+   "cause": "保存按钮固定左偏移 320vp",
+   "expected": {
+    "phone": "fault",
+    "tablet": "ok",
+    "2in1": "ok"
+   },
+   "actual": {
+    "phone": [
+     [
+      "visible",
+      []
+     ]
+    ],
+    "tablet": [
+     [
+      "visible",
+      []
+     ]
+    ],
+    "2in1": [
+     [
+      "visible",
+      []
+     ]
+    ]
+   },
+   "status": [
+    "passed"
+   ],
+   "matches_contract": false,
+   "label_check": [
+    {
+     "phone": "missing",
+     "tablet": "painted",
+     "2in1": "painted"
+    }
+   ],
+   "content_flags_control": []
+  },
+  {
+   "id": "F3",
+   "control": "搜索笔记标题或正文",
+   "cause": "搜索框固定 196vp，宽屏不随窗口变宽",
+   "expected": {
+    "phone": "ok",
+    "tablet": "not-covered",
+    "2in1": "not-covered"
+   },
+   "actual": {
+    "phone": [
+     [
+      "visible",
+      []
+     ],
+     [
+      "visible",
+      []
+     ]
+    ],
+    "tablet": [
+     [
+      "visible",
+      []
+     ],
+     [
+      "visible",
+      []
+     ]
+    ],
+    "2in1": [
+     [
+      "visible",
+      []
+     ],
+     [
+      "visible",
+      []
+     ]
+    ]
+   },
+   "status": [
+    "passed",
+    "passed"
+   ],
+   "matches_contract": true,
+   "label_check": [],
+   "content_flags_control": []
+  },
+  {
+   "id": "F4",
+   "control": "立即同步",
+   "cause": "侧栏固定 688vp 高",
+   "expected": {
+    "phone": "ok",
+    "tablet": "fault",
+    "2in1": "fault"
+   },
+   "actual": {
+    "phone": [
+     [
+      "visible",
+      []
+     ]
+    ],
+    "tablet": [
+     [
+      "absent",
+      []
+     ]
+    ],
+    "2in1": [
+     [
+      "absent",
+      []
+     ]
+    ]
+   },
+   "status": [
+    "failed"
+   ],
+   "matches_contract": true,
+   "label_check": [],
+   "content_flags_control": [
+    "main：文本出现次数「立即同步」"
+   ]
+  },
+  {
+   "id": "F5",
+   "control": "删除",
+   "cause": "预览按钮使用平板坐标",
+   "expected": {
+    "phone": "fault",
+    "tablet": "ok",
+    "2in1": "ok"
+   },
+   "actual": {
+    "phone": [
+     [
+      "fault",
+      [
+       "overlap"
+      ]
+     ]
+    ],
+    "tablet": [
+     [
+      "visible",
+      []
+     ]
+    ],
+    "2in1": [
+     [
+      "visible",
+      []
+     ]
+    ]
+   },
+   "status": [
+    "failed"
+   ],
+   "matches_contract": true,
+   "label_check": [],
+   "content_flags_control": []
+  }
+ ],
+ "other_findings": [
+  {
+   "page": "main",
+   "kind": "layout",
+   "label": "⚙ / 设置",
+   "status": "failed",
+   "classification": "cross_device_layout_difference",
+   "actual": {
+    "phone": [
+     "visible",
+     []
+    ],
+    "tablet": [
+     "fault",
+     [
+      [
+       "outside-window",
+       null
+      ]
+     ]
+    ],
+    "2in1": [
+     "visible",
+     []
+    ]
+   }
+  },
+  {
+   "page": "main",
+   "kind": "layout",
+   "label": "⟳",
+   "status": "failed",
+   "classification": "absent",
+   "actual": {
+    "phone": [
+     "visible",
+     []
+    ],
+    "tablet": [
+     "absent",
+     []
+    ],
+    "2in1": [
+     "absent",
+     []
+    ]
+   }
+  },
+  {
+   "page": "main",
+   "kind": "layout",
+   "label": "⚙",
+   "status": "failed",
+   "classification": "cross_device_layout_difference",
+   "actual": {
+    "phone": [
+     "visible",
+     []
+    ],
+    "tablet": [
+     "fault",
+     [
+      [
+       "outside-window",
+       null
+      ]
+     ]
+    ],
+    "2in1": [
+     "visible",
+     []
+    ]
+   }
+  },
+  {
+   "page": "main",
+   "kind": "layout",
+   "label": "设置",
+   "status": "failed",
+   "classification": "cross_device_layout_difference",
+   "actual": {
+    "phone": [
+     "visible",
+     []
+    ],
+    "tablet": [
+     "fault",
+     [
+      [
+       "outside-window",
+       null
+      ]
+     ]
+    ],
+    "2in1": [
+     "visible",
+     []
+    ]
+   }
+  },
+  {
+   "page": "main",
+   "kind": "layout",
+   "label": "🔄",
+   "status": "failed",
+   "classification": "absent",
+   "actual": {
+    "phone": [
+     "visible",
+     []
+    ],
+    "tablet": [
+     "absent",
+     []
+    ],
+    "2in1": [
+     "absent",
+     []
+    ]
+   }
+  },
+  {
+   "page": "main",
+   "kind": "order",
+   "label": "控件先后顺序",
+   "status": "failed",
+   "classification": "cross_device_layout_difference",
+   "actual": [
+    {
+     "first": "+ 新建笔记",
+     "second": "⚙",
+     "relation": {
+      "phone": "below",
+      "tablet": "above",
+      "2in1": "right"
+     }
+    },
+    {
+     "first": "+ 新建笔记",
+     "second": "设置",
+     "relation": {
+      "phone": "below",
+      "tablet": "above",
+      "2in1": "right"
+     }
+    }
+   ]
+  },
+  {
+   "page": "settings",
+   "kind": "layout",
+   "label": "joplin-hap 通过与官方 Joplin 完全一致的 SQLite schema、笔记序列化格式与同步协议，保证同一账号可以在手机和桌面端双向无缝同步。",
+   "status": "review",
+   "classification": "needs_scroll_on_some_devices",
+   "actual": {
+    "phone": [
+     "visible",
+     []
+    ],
+    "tablet": [
+     "scrolled-out",
+     []
+    ],
+    "2in1": [
+     "visible",
+     []
+    ]
+   }
+  },
+  {
+   "page": "editor",
+   "kind": "layout",
+   "label": "<>",
+   "status": "review",
+   "classification": "needs_scroll_on_some_devices",
+   "actual": {
+    "phone": [
+     "partly-scrolled",
+     []
+    ],
+    "tablet": [
+     "visible",
+     []
+    ],
+    "2in1": [
+     "visible",
+     []
+    ]
+   }
+  },
+  {
+   "page": "editor",
+   "kind": "layout",
+   "label": "{ }",
+   "status": "review",
+   "classification": "needs_scroll_on_some_devices",
+   "actual": {
+    "phone": [
+     "scrolled-out",
+     []
+    ],
+    "tablet": [
+     "visible",
+     []
+    ],
+    "2in1": [
+     "visible",
+     []
+    ]
+   }
+  },
+  {
+   "page": "editor",
+   "kind": "layout",
+   "label": "📎 附件",
+   "status": "review",
+   "classification": "needs_scroll_on_some_devices",
+   "actual": {
+    "phone": [
+     "scrolled-out",
+     []
+    ],
+    "tablet": [
+     "visible",
+     []
+    ],
+    "2in1": [
+     "visible",
+     []
+    ]
+   }
+  },
+  {
+   "page": "editor",
+   "kind": "layout",
+   "label": "🔗",
+   "status": "review",
+   "classification": "needs_scroll_on_some_devices",
+   "actual": {
+    "phone": [
+     "scrolled-out",
+     []
+    ],
+    "tablet": [
+     "visible",
+     []
+    ],
+    "2in1": [
+     "visible",
+     []
+    ]
+   }
+  },
+  {
+   "page": "editor",
+   "kind": "layout",
+   "label": "🖼 图片",
+   "status": "review",
+   "classification": "needs_scroll_on_some_devices",
+   "actual": {
+    "phone": [
+     "scrolled-out",
+     []
+    ],
+    "tablet": [
+     "visible",
+     []
+    ],
+    "2in1": [
+     "visible",
+     []
+    ]
+   }
+  }
+ ],
+ "label_findings": {
+  "main": [
+   [
+    "×",
+    "failed",
+    "shared_layout_issue",
+    {
+     "phone": "missing",
+     "tablet": "missing",
+     "2in1": "missing"
+    }
+   ],
+   [
+    "⟳",
+    "failed",
+    "scope_undetermined",
+    {
+     "phone": "missing"
+    }
+   ]
+  ],
+  "search": [],
+  "settings": [
+   [
+    "保存",
+    "failed",
+    "cross_device_layout_difference",
+    {
+     "phone": "missing",
+     "tablet": "painted",
+     "2in1": "painted"
+    }
+   ]
+  ],
+  "editor": []
+ },
+ "content_not_passed": {
+  "main": [
+   "main：文本出现次数「立即同步」",
+   "main：文本出现次数「🔄」",
+   "main：存在性「⟳」",
+   "main：完整文本「⟳」",
+   "main：可用与可见状态「⟳」"
+  ],
+  "search": [],
+  "settings": [
+   "settings：文本出现次数「joplin-hap 通过与官方 Joplin 完全一致的 SQLite schema、笔记序列化格式与同步协议，保证同一账号可以在手机和桌面端双向无缝同步。」"
+  ],
+  "editor": [
+   "editor：存在性「{ }」",
+   "editor：完整文本「{ }」",
+   "editor：可用与可见状态「{ }」",
+   "editor：存在性「📎 附件」",
+   "editor：完整文本「📎 附件」",
+   "editor：可用与可见状态「📎 附件」",
+   "editor：存在性「🔗」",
+   "editor：完整文本「🔗」",
+   "editor：可用与可见状态「🔗」",
+   "editor：存在性「🖼 图片」",
+   "editor：完整文本「🖼 图片」",
+   "editor：可用与可见状态「🖼 图片」"
+  ]
+ },
+ "counts": {
+  "main": {
+   "controls": 30,
+   "content": 52
+  },
+  "search": {
+   "controls": 4,
+   "content": 10
+  },
+  "settings": {
+   "controls": 18,
+   "content": 33
+  },
+  "editor": {
+   "controls": 20,
+   "content": 58
+  }
+ },
+ "pages": {
+  "main": {
+   "labels": [
+    {
+     "id": "b131574088a5c7e22aef",
+     "page": "main",
+     "kind": "label",
+     "label": "×",
+     "status": "failed",
+     "classification": "shared_layout_issue",
+     "actual": {
+      "phone": {
+       "state": "missing",
+       "ink_width": 0.033
+      },
+      "tablet": {
+       "state": "missing",
+       "ink_width": 0.034
+      },
+      "2in1": {
+       "state": "missing",
+       "ink_width": 0.061
+      }
+     },
+     "detail": "手机、平板、电脑的按钮上看不到完整文字，控件树里仍有文字"
+    },
+    {
+     "id": "3f49d36f2fb96507eef5",
+     "page": "main",
+     "kind": "label",
+     "label": "⟳",
+     "status": "failed",
+     "classification": "scope_undetermined",
+     "actual": {
+      "phone": {
+       "state": "missing",
+       "ink_width": 0.0
+      }
+     },
+     "detail": "手机的按钮上看不到完整文字，控件树里仍有文字；平板、电脑证据不足，不能判断是否三端共有"
+    }
+   ],
+   "files": {
+    "phone": {
+     "path": "native-faults-phone/observations/0002-page-main/native.json",
+     "sha256": "ab2517717abeaa593fb2f80d2901c7463d6e2e97ec5fa8cc354350fe54829a69"
+    },
+    "tablet": {
+     "path": "native-faults-tablet/observations/0002-page-main/native.json",
+     "sha256": "d3292bbe553d541af460d6c33869210328895b74ad403c32f1c3c7e36c217e54"
+    },
+    "2in1": {
+     "path": "native-faults-2in1/observations/0002-page-main/native.json",
+     "sha256": "b1d32a1a9d67cc5427bf0e917d6ddcd2112bfbca8adc21c473dce2bae5b8d639"
+    }
+   },
+   "layout": [
+    {
+     "id": "e55ab51c7ab830a1ab50",
+     "page": "main",
+     "kind": "layout",
+     "label": "0 / 回收站 / 🗑",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "8650938c37468e19c370",
+     "page": "main",
+     "kind": "layout",
+     "label": "▼ / 笔记本 / 📁",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "62c10fb5ecd59b680aba",
+     "page": "main",
+     "kind": "layout",
+     "label": "⚙ / 设置",
+     "status": "failed",
+     "classification": "cross_device_layout_difference",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "fault",
+       "hidden_px": {},
+       "findings": [
+        {
+         "rule": "outside-window",
+         "hidden_px": {
+          "bottom": 43
+         }
+        }
+       ]
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "仅部分设备出现布局问题，需对照截图确认"
+    },
+    {
+     "id": "1aa223629170ee3d7644",
+     "page": "main",
+     "kind": "layout",
+     "label": "全部笔记 / 📄",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "3977d3dd469de4669929",
+     "page": "main",
+     "kind": "layout",
+     "label": "新建笔记本 / 📁",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "73075bd8d3aa0ed92989",
+     "page": "main",
+     "kind": "layout",
+     "label": "标签 / 🏷",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "ad2246aef0412a1f2d1e",
+     "page": "main",
+     "kind": "layout",
+     "label": "+ 新建笔记",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "688244183bc3406e82ec",
+     "page": "main",
+     "kind": "layout",
+     "label": "×",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "f35a888b9e5073700287",
+     "page": "main",
+     "kind": "layout",
+     "label": "⟳",
+     "status": "failed",
+     "classification": "absent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "absent",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "absent",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "部分设备没有该控件，且没有滚动或键盘证据可以解释；内容比较会报告同一控件"
+    },
+    {
+     "id": "99790952aff37ab3e0d0",
+     "page": "main",
+     "kind": "layout",
+     "label": "搜索",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "51da19ad330c7599327c",
+     "page": "main",
+     "kind": "layout",
+     "label": "设置",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "a407ee1913bf54c77bc1",
+     "page": "main",
+     "kind": "layout",
+     "label": "0",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "1ec7002af415c5ba43c2",
+     "page": "main",
+     "kind": "layout",
+     "label": "HarmonyOS 笔记",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "f18c1d87ea466c8835d1",
+     "page": "main",
+     "kind": "layout",
+     "label": "Joplin",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "d2f0dfeceb5d76b0050a",
+     "page": "main",
+     "kind": "layout",
+     "label": "▼",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "3fa41a16d60287b2f578",
+     "page": "main",
+     "kind": "layout",
+     "label": "⚙",
+     "status": "failed",
+     "classification": "cross_device_layout_difference",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "fault",
+       "hidden_px": {},
+       "findings": [
+        {
+         "rule": "outside-window",
+         "hidden_px": {
+          "bottom": 21
+         }
+        }
+       ]
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "仅部分设备出现布局问题，需对照截图确认"
+    },
+    {
+     "id": "f5162497f244fe0071ea",
+     "page": "main",
+     "kind": "layout",
+     "label": "全部笔记",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": [],
+       "count": 2
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": [],
+       "count": 2
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": [],
+       "count": 2
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "bad103523a200c71c44e",
+     "page": "main",
+     "kind": "layout",
+     "label": "回收站",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "417426c3bf97c81a0694",
+     "page": "main",
+     "kind": "layout",
+     "label": "新建笔记本",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "9115330afdddb3cf80bf",
+     "page": "main",
+     "kind": "layout",
+     "label": "暂无笔记",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "4e563e993eb03e31048c",
+     "page": "main",
+     "kind": "layout",
+     "label": "标签",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "ec75574aa662c57fbddf",
+     "page": "main",
+     "kind": "layout",
+     "label": "点击右下角新建第一篇笔记",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "7b8896ed4bb935fd0eb7",
+     "page": "main",
+     "kind": "layout",
+     "label": "立即同步",
+     "status": "failed",
+     "classification": "absent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "absent",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "absent",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "部分设备没有该控件，且没有滚动或键盘证据可以解释；内容比较会报告同一控件"
+    },
+    {
+     "id": "01f4341af05b6aa78817",
+     "page": "main",
+     "kind": "layout",
+     "label": "笔记本",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "b0cd8e5594ed25e723d2",
+     "page": "main",
+     "kind": "layout",
+     "label": "设置",
+     "status": "failed",
+     "classification": "cross_device_layout_difference",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "fault",
+       "hidden_px": {},
+       "findings": [
+        {
+         "rule": "outside-window",
+         "hidden_px": {
+          "bottom": 19
+         }
+        }
+       ]
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "仅部分设备出现布局问题，需对照截图确认"
+    },
+    {
+     "id": "2e628ea109d65ea8fd12",
+     "page": "main",
+     "kind": "layout",
+     "label": "🏷",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "394337d0af986887ee6e",
+     "page": "main",
+     "kind": "layout",
+     "label": "📁",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": [],
+       "count": 2
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": [],
+       "count": 2
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": [],
+       "count": 2
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "5955e77f3d55041ace5e",
+     "page": "main",
+     "kind": "layout",
+     "label": "📄",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "9f7113a4796422e817e7",
+     "page": "main",
+     "kind": "layout",
+     "label": "🔄",
+     "status": "failed",
+     "classification": "absent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "absent",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "absent",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "部分设备没有该控件，且没有滚动或键盘证据可以解释；内容比较会报告同一控件"
+    },
+    {
+     "id": "4fcf352dbfcfebec0274",
+     "page": "main",
+     "kind": "layout",
+     "label": "🗑",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "a869ebbe71c26fc83ba7",
+     "page": "main",
+     "kind": "order",
+     "label": "控件先后顺序",
+     "status": "failed",
+     "classification": "cross_device_layout_difference",
+     "actual": [
+      {
+       "first": "+ 新建笔记",
+       "second": "⚙",
+       "relation": {
+        "phone": "below",
+        "tablet": "above",
+        "2in1": "right"
+       }
+      },
+      {
+       "first": "+ 新建笔记",
+       "second": "设置",
+       "relation": {
+        "phone": "below",
+        "tablet": "above",
+        "2in1": "right"
+       }
+      }
+     ],
+     "detail": "只报告严格的上下或左右颠倒；上下排改为并排不算"
+    },
+    {
+     "id": "6a5bae2dccdc437ae623",
+     "page": "main",
+     "kind": "size",
+     "label": "控件相对高度",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": [],
+     "detail": "先用全部按钮和输入框的中位比例消除设备缩放，再找单独变大或变小的控件"
+    }
+   ],
+   "content": [
+    {
+     "name": "main：文本出现次数「0」",
+     "status": "passed"
+    },
+    {
+     "name": "main：文本出现次数「HarmonyOS 笔记」",
+     "status": "passed"
+    },
+    {
+     "name": "main：文本出现次数「Joplin」",
+     "status": "passed"
+    },
+    {
+     "name": "main：文本出现次数「▼」",
+     "status": "passed"
+    },
+    {
+     "name": "main：文本出现次数「⚙」",
+     "status": "passed"
+    },
+    {
+     "name": "main：文本出现次数「全部笔记」",
+     "status": "passed"
+    },
+    {
+     "name": "main：文本出现次数「回收站」",
+     "status": "passed"
+    },
+    {
+     "name": "main：文本出现次数「新建笔记本」",
+     "status": "passed"
+    },
+    {
+     "name": "main：文本出现次数「暂无笔记」",
+     "status": "passed"
+    },
+    {
+     "name": "main：文本出现次数「标签」",
+     "status": "passed"
+    },
+    {
+     "name": "main：文本出现次数「点击右下角新建第一篇笔记」",
+     "status": "passed"
+    },
+    {
+     "name": "main：文本出现次数「立即同步」",
+     "status": "failed"
+    },
+    {
+     "name": "main：文本出现次数「笔记本」",
+     "status": "passed"
+    },
+    {
+     "name": "main：文本出现次数「设置」",
+     "status": "passed"
+    },
+    {
+     "name": "main：文本出现次数「🏷」",
+     "status": "passed"
+    },
+    {
+     "name": "main：文本出现次数「📁」",
+     "status": "passed"
+    },
+    {
+     "name": "main：文本出现次数「📄」",
+     "status": "passed"
+    },
+    {
+     "name": "main：文本出现次数「🔄」",
+     "status": "failed"
+    },
+    {
+     "name": "main：文本出现次数「🗑」",
+     "status": "passed"
+    },
+    {
+     "name": "main：存在性「0 / 回收站 / 🗑」",
+     "status": "passed"
+    },
+    {
+     "name": "main：完整文本「0 / 回收站 / 🗑」",
+     "status": "passed"
+    },
+    {
+     "name": "main：可用与可见状态「0 / 回收站 / 🗑」",
+     "status": "passed"
+    },
+    {
+     "name": "main：存在性「▼ / 笔记本 / 📁」",
+     "status": "passed"
+    },
+    {
+     "name": "main：完整文本「▼ / 笔记本 / 📁」",
+     "status": "passed"
+    },
+    {
+     "name": "main：可用与可见状态「▼ / 笔记本 / 📁」",
+     "status": "passed"
+    },
+    {
+     "name": "main：存在性「⚙ / 设置」",
+     "status": "passed"
+    },
+    {
+     "name": "main：完整文本「⚙ / 设置」",
+     "status": "passed"
+    },
+    {
+     "name": "main：可用与可见状态「⚙ / 设置」",
+     "status": "passed"
+    },
+    {
+     "name": "main：存在性「全部笔记 / 📄」",
+     "status": "passed"
+    },
+    {
+     "name": "main：完整文本「全部笔记 / 📄」",
+     "status": "passed"
+    },
+    {
+     "name": "main：可用与可见状态「全部笔记 / 📄」",
+     "status": "passed"
+    },
+    {
+     "name": "main：存在性「新建笔记本 / 📁」",
+     "status": "passed"
+    },
+    {
+     "name": "main：完整文本「新建笔记本 / 📁」",
+     "status": "passed"
+    },
+    {
+     "name": "main：可用与可见状态「新建笔记本 / 📁」",
+     "status": "passed"
+    },
+    {
+     "name": "main：存在性「标签 / 🏷」",
+     "status": "passed"
+    },
+    {
+     "name": "main：完整文本「标签 / 🏷」",
+     "status": "passed"
+    },
+    {
+     "name": "main：可用与可见状态「标签 / 🏷」",
+     "status": "passed"
+    },
+    {
+     "name": "main：存在性「+ 新建笔记」",
+     "status": "passed"
+    },
+    {
+     "name": "main：完整文本「+ 新建笔记」",
+     "status": "passed"
+    },
+    {
+     "name": "main：可用与可见状态「+ 新建笔记」",
+     "status": "passed"
+    },
+    {
+     "name": "main：存在性「×」",
+     "status": "passed"
+    },
+    {
+     "name": "main：完整文本「×」",
+     "status": "passed"
+    },
+    {
+     "name": "main：可用与可见状态「×」",
+     "status": "passed"
+    },
+    {
+     "name": "main：存在性「⟳」",
+     "status": "failed"
+    },
+    {
+     "name": "main：完整文本「⟳」",
+     "status": "failed"
+    },
+    {
+     "name": "main：可用与可见状态「⟳」",
+     "status": "failed"
+    },
+    {
+     "name": "main：存在性「搜索」",
+     "status": "passed"
+    },
+    {
+     "name": "main：完整文本「搜索」",
+     "status": "passed"
+    },
+    {
+     "name": "main：可用与可见状态「搜索」",
+     "status": "passed"
+    },
+    {
+     "name": "main：存在性「设置」",
+     "status": "passed"
+    },
+    {
+     "name": "main：完整文本「设置」",
+     "status": "passed"
+    },
+    {
+     "name": "main：可用与可见状态「设置」",
+     "status": "passed"
+    }
+   ]
+  },
+  "search": {
+   "labels": [
+    {
+     "id": "5ef149311c79ef4f6e13",
+     "page": "search",
+     "kind": "label",
+     "label": "按钮文字",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {},
+     "detail": "已测按钮的文字都画出来了"
+    }
+   ],
+   "files": {
+    "phone": {
+     "path": "native-faults-phone/observations/0005-page-search/native.json",
+     "sha256": "1dd6e673505a87cd7953ec62003a0912ef4fa9473dd57309432ba8623abb27fe"
+    },
+    "tablet": {
+     "path": "native-faults-tablet/observations/0005-page-search/native.json",
+     "sha256": "6c1930db4c3c4d131e385e97f570c1f44efe2c99dcc6df02f90ec0587a7a1101"
+    },
+    "2in1": {
+     "path": "native-faults-2in1/observations/0005-page-search/native.json",
+     "sha256": "2412f15c8ae49c4fe0efb35d28efcb28b78edd1df119ac9cee8fe3864bdeaa1c"
+    }
+   },
+   "layout": [
+    {
+     "id": "3289cf2aace338fca89e",
+     "page": "search",
+     "kind": "layout",
+     "label": "搜索笔记标题或内容",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "ef8105f4150e401715b7",
+     "page": "search",
+     "kind": "layout",
+     "label": "← 返回",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "b51ef43462daba5c0d18",
+     "page": "search",
+     "kind": "layout",
+     "label": "搜索",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "97bde26638ac651df4d3",
+     "page": "search",
+     "kind": "layout",
+     "label": "搜索笔记标题或内容",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "0c478158492961bf6979",
+     "page": "search",
+     "kind": "order",
+     "label": "控件先后顺序",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": [],
+     "detail": "只报告严格的上下或左右颠倒；上下排改为并排不算"
+    },
+    {
+     "id": "879f2fae69b80909c257",
+     "page": "search",
+     "kind": "size",
+     "label": "控件相对高度",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": [],
+     "detail": "先用全部按钮和输入框的中位比例消除设备缩放，再找单独变大或变小的控件"
+    }
+   ],
+   "content": [
+    {
+     "name": "search：文本出现次数「搜索笔记标题或内容」",
+     "status": "passed"
+    },
+    {
+     "name": "search：存在性「搜索笔记标题或内容」",
+     "status": "passed"
+    },
+    {
+     "name": "search：完整文本「搜索笔记标题或内容」",
+     "status": "passed"
+    },
+    {
+     "name": "search：可用与可见状态「搜索笔记标题或内容」",
+     "status": "passed"
+    },
+    {
+     "name": "search：存在性「← 返回」",
+     "status": "passed"
+    },
+    {
+     "name": "search：完整文本「← 返回」",
+     "status": "passed"
+    },
+    {
+     "name": "search：可用与可见状态「← 返回」",
+     "status": "passed"
+    },
+    {
+     "name": "search：存在性「搜索」",
+     "status": "passed"
+    },
+    {
+     "name": "search：完整文本「搜索」",
+     "status": "passed"
+    },
+    {
+     "name": "search：可用与可见状态「搜索」",
+     "status": "passed"
+    }
+   ]
+  },
+  "settings": {
+   "labels": [
+    {
+     "id": "2d1d9d12e34fa5389973",
+     "page": "settings",
+     "kind": "label",
+     "label": "保存",
+     "status": "failed",
+     "classification": "cross_device_layout_difference",
+     "actual": {
+      "phone": {
+       "state": "missing",
+       "ink_width": 0.0
+      },
+      "tablet": {
+       "state": "painted",
+       "ink_width": 0.778
+      },
+      "2in1": {
+       "state": "painted",
+       "ink_width": 0.776
+      }
+     },
+     "detail": "手机的按钮上看不到完整文字，控件树里仍有文字"
+    }
+   ],
+   "files": {
+    "phone": {
+     "path": "native-faults-phone/observations/0011-page-settings/native.json",
+     "sha256": "bf20f9700c039da20eab0abf16cb73933d92efd68402350663c5c0cfd03d6e93"
+    },
+    "tablet": {
+     "path": "native-faults-tablet/observations/0011-page-settings/native.json",
+     "sha256": "ce78ca10cdff606901cb3b89c7a53253f8f2a43532831a8f157ea1c81145fbc3"
+    },
+    "2in1": {
+     "path": "native-faults-2in1/observations/0011-page-settings/native.json",
+     "sha256": "714fb4e4d48e4ad9a9454acc21112a2bb9010dbfbaff1b0db6477cba862813b8"
+    }
+   },
+   "layout": [
+    {
+     "id": "788fa0c4274c9984d67e",
+     "page": "settings",
+     "kind": "layout",
+     "label": "https://your.joplin.server",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "f5a4acac8663965e87b8",
+     "page": "settings",
+     "kind": "layout",
+     "label": "user@example.com",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "b4ccb60410f0dad646ed",
+     "page": "settings",
+     "kind": "layout",
+     "label": "••••••",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "16d0930f5ba230f6b6dc",
+     "page": "settings",
+     "kind": "layout",
+     "label": "← 返回",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "d76c0096d140e7e10c84",
+     "page": "settings",
+     "kind": "layout",
+     "label": "保存",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "372dccef17f5cb0e4eb3",
+     "page": "settings",
+     "kind": "layout",
+     "label": "强制全量重新同步",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "aacd09c12a436da87239",
+     "page": "settings",
+     "kind": "layout",
+     "label": "立即同步",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "9e1fe78759d97b382680",
+     "page": "settings",
+     "kind": "layout",
+     "label": "Joplin Server URL",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "785dd2f6ad498b05a1ed",
+     "page": "settings",
+     "kind": "layout",
+     "label": "Joplin Server 目标",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "9331e5fbca67dfa5105b",
+     "page": "settings",
+     "kind": "layout",
+     "label": "joplin-hap 兼容所有上游同步实现——Joplin Server、Nextcloud（WebDAV）、Dropbox、OneDrive、本地文件夹。在「Joplin Server URL」填写完整的 https 地址，然后在桌面端用同一账号登录即可。",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "54c0060437d902704823",
+     "page": "settings",
+     "kind": "layout",
+     "label": "joplin-hap 通过与官方 Joplin 完全一致的 SQLite schema、笔记序列化格式与同步协议，保证同一账号可以在手机和桌面端双向无缝同步。",
+     "status": "review",
+     "classification": "needs_scroll_on_some_devices",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "scrolled-out",
+       "hidden_px": {
+        "bottom": 107
+       },
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "部分设备要滚动才能看到；可能是正常适配，也可能不易发现，由人判断"
+    },
+    {
+     "id": "c92d6c545be1383dcff6",
+     "page": "settings",
+     "kind": "layout",
+     "label": "同步状态",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "4b8ff2861f8c7bf40a58",
+     "page": "settings",
+     "kind": "layout",
+     "label": "同步设置",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "b24f91fe1ce2dd691765",
+     "page": "settings",
+     "kind": "layout",
+     "label": "如何搭建 Joplin Server？",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "91327acfd518d7c025b2",
+     "page": "settings",
+     "kind": "layout",
+     "label": "密码",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "8be8c004ac13ee81900d",
+     "page": "settings",
+     "kind": "layout",
+     "label": "请先填写服务器信息，然后点击「立即同步」。",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "0446c0b354d9e6287387",
+     "page": "settings",
+     "kind": "layout",
+     "label": "邮箱",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "eb9ea26e940c821b3bed",
+     "page": "settings",
+     "kind": "layout",
+     "label": "•••••• 内控件",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "e5afe0bd2fb5846aaa03",
+     "page": "settings",
+     "kind": "order",
+     "label": "控件先后顺序",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": [],
+     "detail": "只报告严格的上下或左右颠倒；上下排改为并排不算"
+    },
+    {
+     "id": "dde10ad7ac5ab492f152",
+     "page": "settings",
+     "kind": "size",
+     "label": "控件相对高度",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": [],
+     "detail": "先用全部按钮和输入框的中位比例消除设备缩放，再找单独变大或变小的控件"
+    }
+   ],
+   "content": [
+    {
+     "name": "settings：文本出现次数「Joplin Server URL」",
+     "status": "passed"
+    },
+    {
+     "name": "settings：文本出现次数「Joplin Server 目标」",
+     "status": "passed"
+    },
+    {
+     "name": "settings：文本出现次数「joplin-hap 兼容所有上游同步实现——Joplin Server、Nextcloud（WebDAV）、Dropbox、OneDrive、本地文件夹。在「Joplin Server URL」填写完整的 https 地址，然后在桌面端用同一账号登录即可。」",
+     "status": "passed"
+    },
+    {
+     "name": "settings：文本出现次数「joplin-hap 通过与官方 Joplin 完全一致的 SQLite schema、笔记序列化格式与同步协议，保证同一账号可以在手机和桌面端双向无缝同步。」",
+     "status": "failed"
+    },
+    {
+     "name": "settings：文本出现次数「同步状态」",
+     "status": "passed"
+    },
+    {
+     "name": "settings：文本出现次数「同步设置」",
+     "status": "passed"
+    },
+    {
+     "name": "settings：文本出现次数「如何搭建 Joplin Server？」",
+     "status": "passed"
+    },
+    {
+     "name": "settings：文本出现次数「密码」",
+     "status": "passed"
+    },
+    {
+     "name": "settings：文本出现次数「请先填写服务器信息，然后点击「立即同步」。」",
+     "status": "passed"
+    },
+    {
+     "name": "settings：文本出现次数「邮箱」",
+     "status": "passed"
+    },
+    {
+     "name": "settings：存在性「https://your.joplin.server」",
+     "status": "passed"
+    },
+    {
+     "name": "settings：完整文本「https://your.joplin.server」",
+     "status": "passed"
+    },
+    {
+     "name": "settings：可用与可见状态「https://your.joplin.server」",
+     "status": "passed"
+    },
+    {
+     "name": "settings：存在性「user@example.com」",
+     "status": "passed"
+    },
+    {
+     "name": "settings：完整文本「user@example.com」",
+     "status": "passed"
+    },
+    {
+     "name": "settings：可用与可见状态「user@example.com」",
+     "status": "passed"
+    },
+    {
+     "name": "settings：存在性「••••••」",
+     "status": "passed"
+    },
+    {
+     "name": "settings：完整文本「••••••」",
+     "status": "passed"
+    },
+    {
+     "name": "settings：可用与可见状态「••••••」",
+     "status": "passed"
+    },
+    {
+     "name": "settings：存在性「← 返回」",
+     "status": "passed"
+    },
+    {
+     "name": "settings：完整文本「← 返回」",
+     "status": "passed"
+    },
+    {
+     "name": "settings：可用与可见状态「← 返回」",
+     "status": "passed"
+    },
+    {
+     "name": "settings：存在性「保存」",
+     "status": "passed"
+    },
+    {
+     "name": "settings：完整文本「保存」",
+     "status": "passed"
+    },
+    {
+     "name": "settings：可用与可见状态「保存」",
+     "status": "passed"
+    },
+    {
+     "name": "settings：存在性「强制全量重新同步」",
+     "status": "passed"
+    },
+    {
+     "name": "settings：完整文本「强制全量重新同步」",
+     "status": "passed"
+    },
+    {
+     "name": "settings：可用与可见状态「强制全量重新同步」",
+     "status": "passed"
+    },
+    {
+     "name": "settings：存在性「立即同步」",
+     "status": "passed"
+    },
+    {
+     "name": "settings：完整文本「立即同步」",
+     "status": "passed"
+    },
+    {
+     "name": "settings：可用与可见状态「立即同步」",
+     "status": "passed"
+    },
+    {
+     "name": "settings：存在性「•••••• 内唯一交互子控件 Stack」",
+     "status": "passed"
+    },
+    {
+     "name": "settings：可用与可见状态「•••••• 内唯一交互子控件 Stack」",
+     "status": "passed"
+    }
+   ]
+  },
+  "editor": {
+   "labels": [
+    {
+     "id": "4ba527a9da3d2af3758a",
+     "page": "editor",
+     "kind": "label",
+     "label": "按钮文字",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {},
+     "detail": "已测按钮的文字都画出来了"
+    }
+   ],
+   "files": {
+    "phone": {
+     "path": "native-faults-phone/observations/0017-page-editor/native.json",
+     "sha256": "c413ea0ee3195c05cae3a987a09ac3bbeb88fb520afd912685ddf1f7359b51f9"
+    },
+    "tablet": {
+     "path": "native-faults-tablet/observations/0017-page-editor/native.json",
+     "sha256": "672db835261af85b3dbc684e1db5c30dbbd60eabdb2b9b7a595ff565a826f455"
+    },
+    "2in1": {
+     "path": "native-faults-2in1/observations/0017-page-editor/native.json",
+     "sha256": "6028cb77e44cd84521249cd3cb9b6acd0970f35b477077a0eb68280016505856"
+    }
+   },
+   "layout": [
+    {
+     "id": "0d2a9d63544d12792005",
+     "page": "editor",
+     "kind": "layout",
+     "label": "在这里开始书写…",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "5f41ba9e0c4778cd7247",
+     "page": "editor",
+     "kind": "layout",
+     "label": "输入标签名称后点击「添加标签」",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "d6e6528646f1f3a29eba",
+     "page": "editor",
+     "kind": "layout",
+     "label": "<>",
+     "status": "review",
+     "classification": "needs_scroll_on_some_devices",
+     "actual": {
+      "phone": {
+       "state": "partly-scrolled",
+       "hidden_px": {
+        "right": 77
+       },
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "部分设备要滚动才能看到；可能是正常适配，也可能不易发现，由人判断"
+    },
+    {
+     "id": "7d598b450224d3f492bd",
+     "page": "editor",
+     "kind": "layout",
+     "label": "B",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "b3ed8bfde4c2514a9e08",
+     "page": "editor",
+     "kind": "layout",
+     "label": "H",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "4b8147ffe9f9a9457fe4",
+     "page": "editor",
+     "kind": "layout",
+     "label": "I",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "dc5b3272dd26c34fbdf6",
+     "page": "editor",
+     "kind": "layout",
+     "label": "S",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "0aaab65117560e9e8b45",
+     "page": "editor",
+     "kind": "layout",
+     "label": "{ }",
+     "status": "review",
+     "classification": "needs_scroll_on_some_devices",
+     "actual": {
+      "phone": {
+       "state": "scrolled-out",
+       "hidden_px": {
+        "right": 1044
+       },
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "部分设备要滚动才能看到；可能是正常适配，也可能不易发现，由人判断"
+    },
+    {
+     "id": "3f8ee18608d7a61e23c1",
+     "page": "editor",
+     "kind": "layout",
+     "label": "• 列表",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "3965de0d42868c3ce693",
+     "page": "editor",
+     "kind": "layout",
+     "label": "← 返回",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "2ce6f8a4b4b519527cfb",
+     "page": "editor",
+     "kind": "layout",
+     "label": "☑ 待办",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "0a2f4439f5117cc24666",
+     "page": "editor",
+     "kind": "layout",
+     "label": "保存",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "8381fa6abfe18807f169",
+     "page": "editor",
+     "kind": "layout",
+     "label": "删除",
+     "status": "failed",
+     "classification": "cross_device_layout_difference",
+     "actual": {
+      "phone": {
+       "state": "fault",
+       "hidden_px": {},
+       "findings": [
+        {
+         "rule": "overlap",
+         "by": "预览",
+         "share": 0.539
+        }
+       ]
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "仅部分设备出现布局问题，需对照截图确认"
+    },
+    {
+     "id": "dfd6d0c8c830d8829976",
+     "page": "editor",
+     "kind": "layout",
+     "label": "添加标签",
+     "status": "failed",
+     "classification": "cross_device_layout_difference",
+     "actual": {
+      "phone": {
+       "state": "fault",
+       "hidden_px": {},
+       "findings": [
+        {
+         "rule": "outside-window",
+         "hidden_px": {
+          "right": 239
+         }
+        }
+       ]
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "仅部分设备出现布局问题，需对照截图确认"
+    },
+    {
+     "id": "8c230018d91a75686036",
+     "page": "editor",
+     "kind": "layout",
+     "label": "预览",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "59ba4d337174579d0422",
+     "page": "editor",
+     "kind": "layout",
+     "label": "📎 附件",
+     "status": "review",
+     "classification": "needs_scroll_on_some_devices",
+     "actual": {
+      "phone": {
+       "state": "scrolled-out",
+       "hidden_px": {
+        "right": 1044
+       },
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "部分设备要滚动才能看到；可能是正常适配，也可能不易发现，由人判断"
+    },
+    {
+     "id": "450139f56fdc91852956",
+     "page": "editor",
+     "kind": "layout",
+     "label": "🔗",
+     "status": "review",
+     "classification": "needs_scroll_on_some_devices",
+     "actual": {
+      "phone": {
+       "state": "scrolled-out",
+       "hidden_px": {
+        "right": 1044
+       },
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "部分设备要滚动才能看到；可能是正常适配，也可能不易发现，由人判断"
+    },
+    {
+     "id": "6438f05ce3fd0d13ba14",
+     "page": "editor",
+     "kind": "layout",
+     "label": "🖼 图片",
+     "status": "review",
+     "classification": "needs_scroll_on_some_devices",
+     "actual": {
+      "phone": {
+       "state": "scrolled-out",
+       "hidden_px": {
+        "right": 1044
+       },
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "部分设备要滚动才能看到；可能是正常适配，也可能不易发现，由人判断"
+    },
+    {
+     "id": "4e59699a77cc904d51de",
+     "page": "editor",
+     "kind": "layout",
+     "label": "该笔记暂无标签",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "6b3a5b6d4cb0081bf220",
+     "page": "editor",
+     "kind": "layout",
+     "label": "无标题",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": {
+      "phone": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "tablet": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      },
+      "2in1": {
+       "state": "visible",
+       "hidden_px": {},
+       "findings": []
+      }
+     },
+     "detail": "三端均完整可见"
+    },
+    {
+     "id": "be7e9e228922fb5d864c",
+     "page": "editor",
+     "kind": "order",
+     "label": "控件先后顺序",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": [],
+     "detail": "只报告严格的上下或左右颠倒；上下排改为并排不算"
+    },
+    {
+     "id": "2047eee2a489281df845",
+     "page": "editor",
+     "kind": "size",
+     "label": "控件相对高度",
+     "status": "passed",
+     "classification": "consistent",
+     "actual": [],
+     "detail": "先用全部按钮和输入框的中位比例消除设备缩放，再找单独变大或变小的控件"
+    }
+   ],
+   "content": [
+    {
+     "name": "editor：文本出现次数「该笔记暂无标签」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：存在性「在这里开始书写…」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：完整文本「在这里开始书写…」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：可用与可见状态「在这里开始书写…」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：存在性「输入标签名称后点击「添加标签」」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：完整文本「输入标签名称后点击「添加标签」」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：可用与可见状态「输入标签名称后点击「添加标签」」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：存在性「<>」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：完整文本「<>」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：可用与可见状态「<>」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：存在性「B」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：完整文本「B」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：可用与可见状态「B」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：存在性「H」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：完整文本「H」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：可用与可见状态「H」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：存在性「I」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：完整文本「I」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：可用与可见状态「I」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：存在性「S」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：完整文本「S」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：可用与可见状态「S」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：存在性「{ }」",
+     "status": "failed"
+    },
+    {
+     "name": "editor：完整文本「{ }」",
+     "status": "failed"
+    },
+    {
+     "name": "editor：可用与可见状态「{ }」",
+     "status": "failed"
+    },
+    {
+     "name": "editor：存在性「• 列表」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：完整文本「• 列表」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：可用与可见状态「• 列表」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：存在性「← 返回」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：完整文本「← 返回」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：可用与可见状态「← 返回」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：存在性「☑ 待办」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：完整文本「☑ 待办」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：可用与可见状态「☑ 待办」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：存在性「保存」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：完整文本「保存」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：可用与可见状态「保存」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：存在性「删除」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：完整文本「删除」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：可用与可见状态「删除」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：存在性「添加标签」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：完整文本「添加标签」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：可用与可见状态「添加标签」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：存在性「预览」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：完整文本「预览」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：可用与可见状态「预览」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：存在性「📎 附件」",
+     "status": "failed"
+    },
+    {
+     "name": "editor：完整文本「📎 附件」",
+     "status": "failed"
+    },
+    {
+     "name": "editor：可用与可见状态「📎 附件」",
+     "status": "failed"
+    },
+    {
+     "name": "editor：存在性「🔗」",
+     "status": "failed"
+    },
+    {
+     "name": "editor：完整文本「🔗」",
+     "status": "failed"
+    },
+    {
+     "name": "editor：可用与可见状态「🔗」",
+     "status": "failed"
+    },
+    {
+     "name": "editor：存在性「🖼 图片」",
+     "status": "failed"
+    },
+    {
+     "name": "editor：完整文本「🖼 图片」",
+     "status": "failed"
+    },
+    {
+     "name": "editor：可用与可见状态「🖼 图片」",
+     "status": "failed"
+    },
+    {
+     "name": "editor：存在性「无标题」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：完整文本「无标题」",
+     "status": "passed"
+    },
+    {
+     "name": "editor：可用与可见状态「无标题」",
+     "status": "passed"
+    }
+   ]
+  }
+ }
+}

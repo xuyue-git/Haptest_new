@@ -1,0 +1,76 @@
+{
+ "code": {
+  "haprepair/layout_spacing.py": "1f3492fb4a8c52be67d367a82b22d139257249cf17f5ce4a3b3a334e143a39b1",
+  "haprepair/layout_consistency.py": "9d8a559411ea1a147d31de769aa1804477694887d825235ed589b306a8753e19",
+  "scripts/spacing_corpus.py": "ff6d2f4f66cece3ab4b58cbf9501734f2163bdcf057968991e615ae941c31482"
+ },
+ "builds": {
+  "dual-repair": {
+   "pages": 230,
+   "judged": 230,
+   "reported": 0,
+   "findings": []
+  },
+  "manual-reference": {
+   "pages": 228,
+   "judged": 228,
+   "reported": 0,
+   "findings": []
+  },
+  "literal-baseline": {
+   "pages": 73,
+   "judged": 73,
+   "reported": 0,
+   "findings": []
+  },
+  "literal-reference": {
+   "pages": 69,
+   "judged": 69,
+   "reported": 0,
+   "findings": []
+  },
+  "fixed": {
+   "pages": 230,
+   "judged": 230,
+   "reported": 0,
+   "findings": []
+  },
+  "model-toolbar": {
+   "pages": 230,
+   "judged": 230,
+   "reported": 119,
+   "findings": [
+    {
+     "label": "B、I、S、H、• 列表、☑ 待办、<>、{ }、🔗、🖼 图片、📎 附件",
+     "classification": "shared_layout_issue",
+     "states": {
+      "phone": "touching",
+      "tablet": "touching",
+      "2in1": "touching"
+     },
+     "pages": 116,
+     "first": "button--------after@0004"
+    },
+    {
+     "label": "B、I、S、H、• 列表、☑ 待办、<>、{ }、🔗、🖼 图片、📎 附件",
+     "classification": "scope_undetermined",
+     "states": {
+      "phone": "not-measured",
+      "tablet": "not-measured",
+      "2in1": "touching"
+     },
+     "pages": 3,
+     "first": "focus-tag-after@0017"
+    }
+   ]
+  }
+ },
+ "secondApplication": {
+  "not inspectable: 需要唯一且有边界的应用窗口": 11,
+  "screens": 70,
+  "filled_buttons": 0,
+  "screens_with_two_or_more": 0,
+  "distinct_dumps": 35,
+  "touching": []
+ }
+}

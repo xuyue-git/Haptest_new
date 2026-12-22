@@ -1,0 +1,17 @@
+[
+ {
+  "buttons": "all",
+  "device": "phone",
+  "observed": "0px between neighbouring buttons of a row and 0px between the rows of buttons (before the first edit: 21px between neighbouring buttons)"
+ },
+ {
+  "buttons": "all",
+  "device": "tablet",
+  "observed": "0px between neighbouring buttons of a row (before the first edit: 13px between neighbouring buttons)"
+ },
+ {
+  "buttons": "all",
+  "device": "2in1",
+  "observed": "0px between neighbouring buttons of a row (before the first edit: 11px between neighbouring buttons)"
+ }
+]

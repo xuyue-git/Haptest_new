@@ -1,0 +1,100 @@
+{
+  "profile": "HapTest_Tablet_API21",
+  "api": 21,
+  "execution": "separate sessions on the same local simulator profile",
+  "distinctFreshNamespaces": true,
+  "modelCalls": 0,
+  "control": {
+    "cards": 1,
+    "seconds": 7.264999999999418,
+    "status": "failed",
+    "afterEvidence": "out\\deepseek-n04-tablet-control-20261206\\native-tablet-control\\observations\\0165-automatic-return-no-search-pressed-bounded-observation\\evidence.json",
+    "afterEvidenceSHA256": "0f8657480d14cc30e097d976acee67975c64450d3b32105bc333bfe997ff6e2e",
+    "screenshotSHA256": "d8d4196d4d1e003376be1661a6ae868c21fec737326a03dfbd407921174a66c7",
+    "preExplicitCards": 1,
+    "preExplicitSeconds": 9.639999999999418,
+    "preExplicitEvidence": "out\\deepseek-n04-tablet-control-20261206\\native-tablet-control\\observations\\0166-button----before\\evidence.json",
+    "preExplicitSHA256": "4b75e2e2f47b09d17316cdfc2c711758343fc0e5b3cb1b8827555d68b81c53d4",
+    "preExplicitScreenshotSHA256": "d8d4196d4d1e003376be1661a6ae868c21fec737326a03dfbd407921174a66c7"
+  },
+  "model": {
+    "cards": 0,
+    "seconds": 1.6880000000001019,
+    "status": "passed",
+    "afterEvidence": "out\\deepseek-n04-20261206\\native-model-tablet\\observations\\0163-button------after\\evidence.json",
+    "afterEvidenceSHA256": "c328b2a1f54fe7931b06fed4464e4d3becff3a7d629570bb408faefb6a7be3b8",
+    "screenshotSHA256": "47507eb98f17a6f28a1ea4b08c94533c264725c86422167496345126bf030c11",
+    "preExplicitCards": 0,
+    "preExplicitSeconds": 3.655999999999949,
+    "preExplicitEvidence": "out\\deepseek-n04-20261206\\native-model-tablet\\observations\\0164-button----before\\evidence.json",
+    "preExplicitSHA256": "a0db6c3669afcc0bbee5d62b7f1a61010240e266ff9c9df5d21714f33e446fbd",
+    "preExplicitScreenshotSHA256": "47507eb98f17a6f28a1ea4b08c94533c264725c86422167496345126bf030c11"
+  },
+  "outcomes": [
+    {
+      "id": "N01-create-save-reopen",
+      "baseline": "passed",
+      "model": "passed"
+    },
+    {
+      "id": "N02-edit-restart",
+      "baseline": "passed",
+      "model": "passed"
+    },
+    {
+      "id": "N03-explicit-search",
+      "baseline": "passed",
+      "model": "passed"
+    },
+    {
+      "id": "N04-search-return-freshness",
+      "baseline": "failed",
+      "model": "passed"
+    },
+    {
+      "id": "N05-delete-cancel",
+      "baseline": "passed",
+      "model": "passed"
+    },
+    {
+      "id": "N06-delete-confirm",
+      "baseline": "passed",
+      "model": "passed"
+    },
+    {
+      "id": "N07-trash-create-ownership",
+      "baseline": "failed",
+      "model": "failed"
+    },
+    {
+      "id": "N08-healthy-survival",
+      "baseline": "passed",
+      "model": "passed"
+    }
+  ],
+  "controlReportSHA256": "6e21ed7754bf768074ed97f5f6056d6050d19c8fe38462fd1674293b20d5afa4",
+  "modelReportSHA256": "93f70a7b09053518b71abdf04b576f51eaa68100511632cc65a2fb7f5c057215",
+  "controlHAPSHA256": "9250fac9cb1be1fb0142807cf40a614875e13996419c7e75491d7bf03a933a0b",
+  "modelHAPSHA256": "3157f439309ce07f30ad4d682b9e244c66d96a234416de7812a9e7f1d940140c",
+  "retainedOtherCheckResults": true,
+  "reproducedAndRepaired": true,
+  "sameActionSequence": true,
+  "actions": [
+    104,
+    104
+  ],
+  "commands": [
+    135,
+    135
+  ],
+  "controlDatabaseEvidenceSHA256": {
+    "database-01-ffa5082b/database-observation.json": "e2d8133f77c2e52847d93c8daafa9a3237e56739906e8769d66acb2d18c92dec",
+    "database-02-572d88fe/database-observation.json": "2dc23bdec31c03f6df680819b27a47dbc4ec711b45508fff98ddf04eeb53a9d0",
+    "database-03-58438953/database-observation.json": "faab9aa944dee018293c786d87a5d060b1bc0d621d564b3b96ecee9138796d5c",
+    "database-04-73afc5a4/database-observation.json": "0f5f3cf9edfb684000fc15fd54cc7094b46e6b9cb539cbb3a508613dd455aa92",
+    "database-05-08bdf312/database-observation.json": "8b601d757d91b8a6eb2ad541e08ac1172ac3529792b3e55eb84909fec66f74f1",
+    "database-06-b4d30423/database-observation.json": "98cc989148eb1bb63e011b1779d2805dc84f5dc5224b27aaa0d82e3a4ef4615b",
+    "database-07-d8091a68/database-observation.json": "f4ae20bdd71dad5b5d3f0caf29d635d022f7ac40f8f7b9d0490b0f3a9c884041",
+    "database-08-57bbf37e/database-observation.json": "1525037070a47829d5ffc58e9a7fc45e7c1644d16e2953bc995d47d0e2170374"
+  }
+}

@@ -1,0 +1,28 @@
+{
+ "endpoint": "https://diandiangpt.top/v1/chat/completions",
+ "model": "DeepSeek-V4.1-Flash",
+ "maxRequests": 3,
+ "maxOutputTokens": 8192,
+ "maxBodyBytes": 16000,
+ "maxEdits": 4,
+ "images": 0,
+ "firstBodySHA256": "b3f602d0d37026420f6d7a576af29cede053d23670dbdb429d59e2de5455d7aa",
+ "firstBodyBytes": 4964,
+ "sourceFile": "entry/src/main/ets/pages/NoteEditor.ets",
+ "acceptance": [
+  "三端编辑页的全部工具栏按钮不用滑动就完整可见",
+  "平板和电脑上保持一行",
+  "原来有间距的按钮没有紧贴在一起（间距大于 2 像素）",
+  "没有出现修改前不存在的布局异常或按钮文字缺失",
+  "三端各八项功能测试全部通过",
+  "每个按钮的顺序、文字、大小、颜色和动作不变"
+ ],
+ "at": "2026-12-20T08:01:06.899063+00:00",
+ "judgedBy": {
+  "haprepair/layout_repair_loop.py": "0bf39cb7ed70f585161a92e9696058f5f478442016673148452769a69c9e9c46",
+  "haprepair/layout_consistency.py": "9d8a559411ea1a147d31de769aa1804477694887d825235ed589b306a8753e19",
+  "haprepair/layout_report.py": "836bec70a3ce0607f48a1cbbebe69630ceaa40669fc08e535b11a40cf3b557d1",
+  "haprepair/layout_spacing.py": "1f3492fb4a8c52be67d367a82b22d139257249cf17f5ce4a3b3a334e143a39b1",
+  "scripts/layout_repair_run.py": "ef2c12db8494cc237c80189b3dfa170382aaf8db81b92b31e156a12ed8f96347"
+ }
+}

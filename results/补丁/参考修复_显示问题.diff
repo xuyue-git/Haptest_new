@@ -1,0 +1,40 @@
+--- a/entry/src/main/ets/pages/NoteEditor.ets
++++ b/entry/src/main/ets/pages/NoteEditor.ets
+@@ -1 +1,2 @@
+ import router from '@ohos.router';
++import { LengthMetrics } from '@kit.ArkUI';
+--- a/entry/src/main/ets/pages/NoteEditor.ets
++++ b/entry/src/main/ets/pages/NoteEditor.ets
+@@ -1,3 +1,3 @@
+-        Scroll() {
+-          Row({ space: 6 }) {
++        // 窄屏自动换行，避免后面的按钮被挤到屏幕外
++        Flex({ wrap: FlexWrap.Wrap, space: { main: LengthMetrics.vp(6), cross: LengthMetrics.vp(6) } }) {
+             Button('B')
+--- a/entry/src/main/ets/pages/NoteEditor.ets
++++ b/entry/src/main/ets/pages/NoteEditor.ets
+@@ -1,9 +1,4 @@
+               .onClick(() => { this.pickDocument(); })
+-          }
+-          .padding({ left: 12, right: 12 })
+         }
+-        .scrollable(ScrollDirection.Horizontal)
+-        .scrollBar(BarState.Off)
+         .width('100%')
+-        .height(40)
+-        .align(Alignment.Start)
++        .padding({ left: 12, right: 12, top: 5, bottom: 5 })
+--- a/entry/src/main/ets/pages/Index.ets
++++ b/entry/src/main/ets/pages/Index.ets
+@@ -1,3 +1,4 @@
+ Button('×')
+               .height(26)
+               .width(34)
++              .padding(0)
+--- a/entry/src/main/ets/pages/Index.ets
++++ b/entry/src/main/ets/pages/Index.ets
+@@ -1,3 +1,4 @@
+ Button(this.store.syncing ? '…' : '⟳')
+             .height(26)
+             .width(34)
++            .padding(0)

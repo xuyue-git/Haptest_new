@@ -1,0 +1,45 @@
+{
+ "status": "abstained",
+ "rounds": [
+  {
+   "number": 1,
+   "usable": true,
+   "reason": null,
+   "problems": [
+    {
+     "buttons": "all",
+     "device": "phone",
+     "observed": "0px between neighbouring buttons of a row and 0px between the rows of buttons (before the first edit: 21px between neighbouring buttons)"
+    },
+    {
+     "buttons": "all",
+     "device": "tablet",
+     "observed": "0px between neighbouring buttons of a row (before the first edit: 13px between neighbouring buttons)"
+    },
+    {
+     "buttons": "all",
+     "device": "2in1",
+     "observed": "0px between neighbouring buttons of a row (before the first edit: 11px between neighbouring buttons)"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "usable": true,
+   "reason": null,
+   "problems": [
+    {
+     "control": "控件先后顺序",
+     "observed": "not reported before the first edit: 只报告严格的上下或左右颠倒；上下排改为并排不算"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "usable": false,
+   "reason": "no edit returned"
+  }
+ ],
+ "requests": 3,
+ "finishedAt": "2026-12-20T11:14:50.392682+00:00"
+}
